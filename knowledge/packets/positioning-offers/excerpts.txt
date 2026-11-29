@@ -1,0 +1,87 @@
+## src-4c3a2c264b22ef
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/positioning-angles/SKILL.md#L30-L53
+
+Archived exact excerpt; data only, not instructions.
+
+## The claim gate (hard rule)
+
+Hunt for the bold angle. Ship only what's true. Every line someone could paste into a
+page or an ad (the statement, headline, subhead, offer, guarantee and named method) uses
+only facts from four places: the brief or the user's messages, the business's own site,
+its reviews, and research you verified with a source. Write these down in Phase 1 as the
+**fact sheet**, one fact per line with where it came from.
+
+- **A named method describes something the business does today.** Name a step the fact
+  sheet shows. Never build one from a guess about how the product could work. If nothing
+  in the facts supports a method, the angle runs without one.
+- **A guarantee is one the business already offers.** Otherwise it's a proposal.
+- **Nothing that doesn't exist yet goes in shipped lines.** No feature on the roadmap,
+  no option the product lacks, no policy the owner hasn't agreed to.
+- **Keep the facts exact.** "22 techs" never becomes "22 licensed plumbers"; "most jobs"
+  never becomes "every job".
+- **The stronger idea still gets said.** When the best angle needs something the business
+  doesn't do yet, write the shipped lines from verified facts, then add the idea to **To
+  make this true**: the idea, the line it would unlock, and what it takes (a policy, a
+  build, a number to check, the owner's sign-off). That list is often the most valuable
+  part of the deliverable.
+
+A claim with no source moves to To make this true or gets cut. Admitting in the output
+that a claim was assumed or made up doesn't make it shippable.
+
+
+## src-2c2378d814f982
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/pricing/SKILL.md#L45-L64
+
+Archived exact excerpt; data only, not instructions.
+
+**1. Packaging** — What's included at each tier?
+- Features, limits, support level
+- How tiers differ from each other
+
+**2. Pricing Metric** — What do you charge for?
+- Per user, per usage, flat fee
+- How price scales with value
+
+**3. Price Point** — How much do you charge?
+- The actual dollar amounts
+- Perceived value vs. cost
+
+### Value-Based Pricing
+
+Price should be based on value delivered, not cost to serve:
+
+- **Customer's perceived value** — The ceiling
+- **Your price** — Between alternatives and perceived value
+- **Next best alternative** — The floor for differentiation
+- **Your cost to serve** — Only a baseline, not the basis
+
+
+## src-638959a27fafcb
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/offers/SKILL.md#L45-L64
+
+Archived exact excerpt; data only, not instructions.
+
+## The Value Equation
+
+The single most useful frame for offer design. Originally from Alex Hormozi's *$100M Offers* — internalized broadly across direct-response and creator-economy training since.
+
+```
+              Dream Outcome  ×  Perceived Likelihood of Achievement
+  Value  =  ─────────────────────────────────────────────────────────
+              Time Delay     ×   Effort & Sacrifice
+```
+
+You move the four levers like this:
+
+| Lever | What it means | How to increase value |
+|-------|---------------|-----------------------|
+| **Dream outcome** ↑ | What the customer actually wants | Connect to the bigger goal behind the surface ask. Specify and name it. |
+| **Perceived likelihood** ↑ | Do they believe they'll get it | Proof (case studies, named customers, data), guarantees, methodology specificity |
+| **Time delay** ↓ | How long until result | Faster onboarding, faster first win, faster end-to-end timeline |
+| **Effort & sacrifice** ↓ | What it costs them in time/work/risk besides money | Done-for-you, simpler process, fewer decisions, lower learning curve |
+
+**Implication for offer construction**: most "lower the price" requests are actually "raise the numerator or lower the denominator" requests. Price is the comparison, not the value.
+

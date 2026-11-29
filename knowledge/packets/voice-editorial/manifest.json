@@ -1,0 +1,29 @@
+{
+  "topic": "voice-editorial",
+  "ask": "packets/voice-editorial/ask.txt",
+  "attachments": [
+    "shared/voice-editorial.md",
+    "shared/research-evidence.md",
+    "shared/positioning-offers.md",
+    "shared/measurement.md",
+    "packets/voice-editorial/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-5d9e6a97d0e0ed",
+    "src-9726345c0bc03f",
+    "src-4c3a2c264b22ef"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}

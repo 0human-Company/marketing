@@ -1,0 +1,228 @@
+## src-f572057aad0698
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/audience-research/SKILL.md#L55-L185
+
+Archived exact excerpt; data only, not instructions.
+
+## Phase 1: Source map
+
+From the product category, pick **5-8 mining sources**. This is a judgment call, not a
+checklist: the wrong sources return polite noise; the right ones return rage, longing,
+and exact vocabulary.
+
+Highest-signal sources by business type:
+
+| Business type | Mine first | Also strong | Usually weak |
+|---|---|---|---|
+| B2B SaaS | G2 + Capterra (2-4★), category subreddits, **competitor G2 reviews** | LinkedIn comment threads, niche Slack/Discord (if public), HN threads | Twitter praise, vendor case studies |
+| E-com / consumer product | Amazon reviews (own + competitor, 2-4★), Reddit | Trustpilot, YouTube review comments, TikTok comments | Instagram comments (performative) |
+| Mobile / app | App Store + Play Store reviews (sort: recent, not helpful), Reddit | YouTube tutorial comments | The app's own community (survivor bias) |
+| Services / agency | Reddit ("anyone hired a...?" threads), X/LinkedIn discussions | Google/Clutch reviews, podcast episode comments | Testimonial pages |
+| Local service business | Google reviews (2 to 4 stars) of the business and the top 3 in its map pack, Reddit trade and city threads ("anyone used a good plumber in...?"), Angi, Yelp and BBB complaints | Nextdoor and neighborhood groups when public, Thumbtack | The business's own testimonials page |
+| Creator / info product | **YouTube comments on category videos** (not the creator's own), Reddit | X replies under big accounts in the niche, Udemy/Skool reviews of competing courses | The creator's own audience (already converted) |
+
+Rules that govern the map:
+
+- **Local example (sample business Hartline Plumbing, Dallas TX).** Mine its Google reviews and those of the top three plumbers in the map pack, one Dallas thread search ("plumber", "water heater", "overcharged"), and the one-to-three-star Angi or Yelp reviews. The switching triggers are usually showing up late, surprise bills and no callback. Those words become the language for ads and the first screen.
+- **Competitor reviews outrank your own.** Your reviews tell you about your product;
+  competitor reviews tell you about the market. Competitor 1-star reviews are switching
+  triggers verbatim. Default: at least one miner on a competitor review surface.
+- **Find the real subreddits, don't guess.** Search `site:reddit.com [category problem
+  language]` and verify the sub is alive (posts in the last week, comments per post >3)
+  before assigning a miner to it. A dead sub burns a slot. We use Exa for this search:
+  it matches on meaning, so a thread that describes the problem in the customer's own
+  words comes up even when no keyword matches (free tier, then pay as you go). Without
+  it, the `site:reddit.com` search in WebSearch does the job.
+- **One source per distinct *conversation type*.** Reviews = post-purchase judgment.
+  Reddit/forums = pre-purchase confusion and comparison. YouTube comments = aspiration
+  and skepticism. Social = identity and hot takes. You want coverage across types, not
+  five review sites.
+- 5-8 sources is the budget. If the category is tiny (niche B2B), 4 deep sources beat 8
+  thin ones. Say so and proceed.
+- Hard caps: each miner ≤ 5 page fetches on its source and ≤ 8 minutes,
+  no sub-agents. A miner that hits its cap returns its pack as-is, labelled
+  `budget-capped`.
+
+Keep the source map as working notes (source, type, why); it becomes Watering Holes in
+audience.md, not chat output. Do not ask permission to mine unless access is ambiguous
+(private community, login wall).
+
+## Phase 2: Parallel mining
+
+**Check the web first.** Before dispatching, make sure your own WebSearch works (the
+Phase 1 subreddit search counts; otherwise run one). If it is denied or errors, the
+miners will be blocked too: don't dispatch them, go to Interview fallback and say why in
+one line. If miners come back blocked anyway, do the same with whatever they returned.
+
+We use Firecrawl to read the review and forum pages: full-page reads, so every quote
+comes from the page itself and not a summary. It has a free tier of 1,000 credits a month
+with no card, and Hobby starts at $16 a month (billed yearly) for 5,000. Without it,
+WebFetch reads the public pages; where it returns only a summary, take the quote from the
+search result with its full URL or report the skip.
+
+Fan out **one subagent per source**, all in parallel, using the Task/Agent tool
+(`general-purpose`). Each subagent's brief must include:
+
+1. The source URL(s)/search strategy, the product, category, and known competitors.
+2. Instruction to read `${CLAUDE_SKILL_DIR}/references/voc-mining-judgment.md` before
+   mining. It carries the signal/noise rules (2-4★ first, specificity weighting,
+   astroturf detection, "I wish it..." flags).
+3. Budget: ≤ 5 page fetches, ≤ 8 minutes, no sub-agents. Return the pack when either is
+   hit. Scraping order: Firecrawl MCP tools if available (`FIRECRAWL_API_KEY` unlocks this),
+   else WebFetch/WebSearch. Scrape real pages. Quotes from search-result snippets are
+   acceptable only with the full source URL, never from memory.
+   Enhanced (`SCRAPECREATORS_API_KEY` set): for Reddit and community material, use
+   ScrapeCreators (paid, with a small free allowance; it reads Reddit, YouTube, TikTok, X and
+   other posts and comments a logged-out page hides) and only its documented endpoints; baseline:
+   use WebFetch/WebSearch on public pages and label the smaller sample. Or treg, one token
+   for many data APIs (pay per call), if you'd rather not open a separate account.
+4. The return contract: an **evidence pack** of 8-15 entries, no prose narrative:
+
+```yaml
+- quote: "<verbatim, unedited, keep typos, keep profanity, ellipses only for trims>"
+  source_url: <full URL>
+  source_type: review | reddit | youtube | forum | social
+  date: <as precise as the page allows; "undated" if truly absent>
+  context: <one line: who's speaking, star rating, what they were replying to>
+  intensity: <1-5 per the rubric in voc-mining-judgment.md>
+  theme: pain | desire | objection | vocabulary | switching-trigger
+  segment_signal: <role/identity cues in the text, or "none">
+```
+
+Hard rules for miners: **verbatim or nothing**: paraphrase is not evidence; no quote
+without a URL; skip inaccessible sources (login walls, blocked scrapes) and report the
+skip rather than improvising; flag suspected astroturf entries instead of silently
+including them.
+
+**25 verbatim quotes across ≥3 source types is the bar for synthesis**. Reach it and
+stop mining. Only if the first wave came back thin (under 15) run one second wave on the
+two richest sources (competitor #2, "best alternative to X" threads). Still under 25?
+Synthesize anyway. Record the confidence in the voc.md header (`Data: LIVE (n quotes, below
+the 25 bar; segment claims are provisional)`) and say it once in plain words in the chat
+note.
+
+## Phase 3: Synthesis
+
+This is where judgment earns its keep. Load `references/voc-mining-judgment.md` yourself
+before synthesizing if you haven't already.
+
+**Cluster pains by frequency × intensity.** A complaint mentioned 12 times at intensity 2
+and one mentioned 4 times at intensity 5 with vivid language are different animals: the
+first is a fact about the category, the second is often the campaign. Score both axes;
+don't let raw counts alone pick the lead pain.
+
+**Separate table stakes from differentiators.** Complaints every vendor in the category
+receives (slow support, "pricing is confusing", onboarding friction) are table stakes.
+Necessary to acknowledge, useless to lead with. Desires and pains that customers use to
+*choose between* options are the differentiating material. Test: would this quote appear
+under any competitor's reviews too? If yes, table stakes.
+
+**Name the dominant emotion.** One word per segment: frustration, anxiety, embarrassment,
+overwhelm, distrust, FOMO. Copy that matches the dominant emotion converts; copy that
+matches the feature list doesn't. Cite the 2-3 quotes that earn the label.
+
+**Harvest repeated exact phrases.** When three unrelated strangers use the same phrase
+("I just want it to work", "death by a thousand integrations", "felt like I needed a
+degree to set it up"), that phrase is headline material. Record it with its count in
+voc.md's Vocabulary section, these go to /direct-response-copy untouched.
+
+**Tag awareness level per segment** (Schwartz): unaware / problem-aware / solution-aware /
+product-aware / most aware. Read it from the language: describing symptoms with no
+category name = problem-aware; comparing named tools = product-aware; asking "is this
+even possible?" = unaware-to-problem. Also note the category's sophistication stage if
+the evidence supports it. What claims customers now roll their eyes at.
+
+**Flag surprises.** Anything that contradicts the brand's current positioning
+(`positioning.md#market-assessment`) or obvious founder assumptions gets its own section. The gold
+is usually what the founder didn't expect: the segment nobody markets to, the "wrong" use
+
+
+## src-8feec5cc716a8e
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/customer-research/SKILL.md#L63-L115
+
+Archived exact excerpt; data only, not instructions.
+
+### Extraction Framework
+
+For each asset, extract:
+
+1. **Jobs to Be Done** — what outcome is the customer trying to achieve?
+   - Functional job: the task itself
+   - Emotional job: how they want to feel
+   - Social job: how they want to be perceived
+
+2. **Pain Points** — what's frustrating, broken, or inadequate about their current situation?
+   - Prioritize pains mentioned unprompted and with emotional language
+
+3. **Trigger Events** — what changed that made them seek a solution?
+   - Common triggers: team growth, new hire, missed target, embarrassing incident, competitor doing something
+
+4. **Desired Outcomes** — what does success look like in their words?
+   - Capture exact quotes, not paraphrases
+
+5. **Language and Vocabulary** — exact words and phrases customers use
+   - This is gold for copy. "We were drowning in spreadsheets" > "manual process inefficiency"
+
+6. **Alternatives Considered** — what else did they look at or try?
+   - Includes doing nothing, hiring someone, or building internally
+
+### Synthesis Steps
+
+After extracting from individual assets:
+
+1. **Cluster by theme** — group similar pains, outcomes, and triggers across assets
+2. **Frequency + intensity scoring** — how often does a theme appear, and how strongly is it felt?
+3. **Segment by customer profile** — do patterns differ by company size, role, use case, or tenure?
+4. **Identify the "money quotes"** — 5-10 verbatim quotes that best represent each theme
+5. **Flag contradictions** — where do customers say one thing but do another?
+
+### Research Quality Guardrails
+
+Label every insight with a confidence level before presenting it:
+
+| Confidence | Criteria |
+|------------|----------|
+| **High** | Theme appears in 3+ independent sources; mentioned unprompted; consistent across segments |
+| **Medium** | Theme appears in 2 sources, or only prompted, or limited to one segment |
+| **Low** | Single source; could be an outlier; needs validation |
+
+**Recency window**: Weight sources from the last 12 months more heavily. Markets shift — a 3-year-old transcript may reflect a different product and buyer.
+
+**Sample bias checks**:
+- Online reviewers skew toward power users and people with strong opinions
+- Support tickets skew toward problems, not value
+- Reddit skews technical and skeptical vs. mainstream buyers
+- Factor this in when drawing conclusions about "all customers"
+
+**Minimum viable sample**: Don't build personas or draw messaging conclusions from fewer than 5 independent data points per segment.
+
+
+## src-9aa21b5cd5297b
+
+https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/copywriting/understand-customers/SKILL.md#L12-L32
+
+Archived exact excerpt; data only, not instructions.
+
+1.  **Core Identity & Role:**
+    *   Who are they *really* (e.g., "ambitious SaaS founder," "overwhelmed marketing manager," "freelancer struggling to scale")?
+    *   What's their primary goal related to the problem my product solves?
+
+2.  **Deepest Pains & Frustrations (The "Nightmare Scenario"):**
+    *   What is their current biggest, most visceral nightmare related to [the problem your product solves, e.g., "link building," "content creation," "sales outreach"]?
+    *   What specific words or phrases do *they* use to describe this pain?
+    *   What deep inner thoughts or inner monologue is driving them?
+    *   What have they tried before that failed or disappointed them? Why?
+    *   What are the emotional consequences of this pain (e.g., "feeling stuck," "wasting money," "falling behind competitors," "imposter syndrome")?
+
+3.  **Unspoken Desires & Aspirations (The "Magic Wand" Outcome):**
+    *   If they could wave a magic wand, what's the ultimate, almost "too good to be true" outcome they dream of regarding [the problem area]?
+    *   Beyond the functional benefit (e.g., "more backlinks"), what does this outcome *mean* for them emotionally or in terms of status (e.g., "market leader," "peace of mind," "industry recognition," "freedom")?
+    *   What would make them feel like they've found a "cheat code" or an "unfair advantage"?
+
+4.  **Language & Worldview:**
+    *   What specific jargon, tools, or influencers are part of their world?
+    *   What's a core belief they hold about [the problem area] that my product can affirm or satisfyingly challenge?
+
+Based on these insights, let's brainstorm initial Blitz Copy angles (Identity Triggers, Emotional Hooks, Pattern Interrupts, Dopamine-Driven Payoffs).
+

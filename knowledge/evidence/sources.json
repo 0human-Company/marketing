@@ -1,0 +1,562 @@
+[
+  {
+    "id": "src-f572057aad0698",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/audience-research/SKILL.md",
+    "section": "Phase 1: Source map",
+    "lines": [
+      55,
+      185
+    ],
+    "sha256": "74d75a360c2363efe1d5196c6cb78087b71aa726ea1a95b93ed015655c5d1235",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/audience-research/SKILL.md#L55-L185",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-8feec5cc716a8e",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/customer-research/SKILL.md",
+    "section": "Extraction Framework",
+    "lines": [
+      63,
+      115
+    ],
+    "sha256": "b9f9c4bd9fe43e500258be5fac79e3b35a242914526e24dec812042267e40a06",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/customer-research/SKILL.md#L63-L115",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-9aa21b5cd5297b",
+    "repo": "Illyism/seo-skills",
+    "revision": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "path": "copywriting/understand-customers/SKILL.md",
+    "section": "selected source range",
+    "lines": [
+      12,
+      32
+    ],
+    "sha256": "79e36cfa540f6227635fe6c9f2e026f03b3883df528affeb3c4f6c4336ac8d3b",
+    "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/copywriting/understand-customers/SKILL.md#L12-L32",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-4c3a2c264b22ef",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/positioning-angles/SKILL.md",
+    "section": "The claim gate (hard rule)",
+    "lines": [
+      30,
+      53
+    ],
+    "sha256": "92390ea1663455b7533fbef9d355da749771d15690546b6d26f903934236d2d9",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/positioning-angles/SKILL.md#L30-L53",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-2c2378d814f982",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/pricing/SKILL.md",
+    "section": "The Three Pricing Axes",
+    "lines": [
+      45,
+      64
+    ],
+    "sha256": "4f0a939631eca1b4bbee22bf6bc88b35ac06c33bfa8e4e837c8767a4bf6f5b54",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/pricing/SKILL.md#L45-L64",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-638959a27fafcb",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/offers/SKILL.md",
+    "section": "The Value Equation",
+    "lines": [
+      45,
+      64
+    ],
+    "sha256": "d5de835c90e65c9fc117508760ca6df5d8d0ab546ffe6933beab089c944ba71c",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/offers/SKILL.md#L45-L64",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-5d9e6a97d0e0ed",
+    "repo": "Illyism/seo-skills",
+    "revision": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "path": "copywriting/blitz-copy/SKILL.md",
+    "section": "Blitz Copy: hook, spike, payoff",
+    "lines": [
+      12,
+      18
+    ],
+    "sha256": "141f6f83751343379db945c90e09c576a91cea8751072bfdfb6d97e6b522fbcc",
+    "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/copywriting/blitz-copy/SKILL.md#L12-L18",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-9726345c0bc03f",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/copywriting/SKILL.md",
+    "section": "Diagnose the Situation First",
+    "lines": [
+      42,
+      108
+    ],
+    "sha256": "86dc0466493e8ac59ab17a8f28fd1403e2a322921ed2a8f96b2d0c442ad99d01",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/copywriting/SKILL.md#L42-L108",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-e83851f12ec78a",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/ads-incrementality-check/SKILL.md",
+    "section": "Phase 1: Pick the denominator",
+    "lines": [
+      88,
+      129
+    ],
+    "sha256": "eeeaa18d106534ff5561fd86ca2073dfbf856be62da96e1c61233ec3e08eaf0b",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/ads-incrementality-check/SKILL.md#L88-L129",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-c907b488a98604",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/ai-search/SKILL.md",
+    "section": "Measurement rules (all modes)",
+    "lines": [
+      42,
+      50
+    ],
+    "sha256": "de5d945b985142fb3ba55249bb02c54a9443a66c85cbf6213eba520e1115ea4d",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/ai-search/SKILL.md#L42-L50",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-9085480f598c86",
+    "repo": "Illyism/seo-skills",
+    "revision": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "path": "seo/dataforseo-serp/SKILL.md",
+    "section": "Workflow A: SERP URL-Overlap Keyword Clustering (Anti-Cannibalization)",
+    "lines": [
+      50,
+      86
+    ],
+    "sha256": "7ca20fe628439694e5a9a4b58cac4562a060d1101cf43cb862d43798c2fda630",
+    "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/dataforseo-serp/SKILL.md#L50-L86",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-2fff1d77906ab8",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/keyword-research/SKILL.md",
+    "section": "Phase 0. Data sources",
+    "lines": [
+      68,
+      92
+    ],
+    "sha256": "1b22fc6d242e3910a285b341a90cad2f11e8fad2a8a46abdb6a48eb41703d7db",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/keyword-research/SKILL.md#L68-L92",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-5abf5a2079bc32",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/keyword-research/SKILL.md",
+    "section": "Phase 3. Cluster and validate",
+    "lines": [
+      142,
+      183
+    ],
+    "sha256": "1b22fc6d242e3910a285b341a90cad2f11e8fad2a8a46abdb6a48eb41703d7db",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/keyword-research/SKILL.md#L142-L183",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-f1a8de9df7874b",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/seo-audit/SKILL.md",
+    "section": "Schema Markup Detection Limitation",
+    "lines": [
+      42,
+      76
+    ],
+    "sha256": "91bad6e5a85a8fef21c8d03876978e4e4e15c23a0785bb7471100d9f3a4beea8",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/seo-audit/SKILL.md#L42-L76",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-473d397a18312d",
+    "repo": "Illyism/seo-skills",
+    "revision": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "path": "seo/on-page/SKILL.md",
+    "section": "What actually moves clicks (top findings)",
+    "lines": [
+      18,
+      42
+    ],
+    "sha256": "ac6f816ebee1bd0ee81a476a7b26be0fd398c581dcd91571edf7bb6b1d86b79f",
+    "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/on-page/SKILL.md#L18-L42",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-43d793d898761b",
+    "repo": "Illyism/seo-skills",
+    "revision": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "path": "seo/block-ai-scrapers/SKILL.md",
+    "section": "Block AI scrapers and coding agents",
+    "lines": [
+      12,
+      33
+    ],
+    "sha256": "0bb5a7edf73ce3f194b53f616409fa094dc67227b2873066e61c4179df5ca7d0",
+    "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/block-ai-scrapers/SKILL.md#L12-L33",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-b31bc6b12400e2",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/ai-seo/SKILL.md",
+    "section": "Reference Routing",
+    "lines": [
+      34,
+      34
+    ],
+    "sha256": "1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/ai-seo/SKILL.md#L34-L34",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-f35dd0ce5be358",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/ai-seo/SKILL.md",
+    "section": "Google's Official Stance vs. Multi-Platform Reality",
+    "lines": [
+      91,
+      113
+    ],
+    "sha256": "1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/ai-seo/SKILL.md#L91-L113",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-2b97552192361c",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/content-strategy/SKILL.md",
+    "section": "Searchable vs Shareable",
+    "lines": [
+      54,
+      65
+    ],
+    "sha256": "6bc1c8df711a6c9466e312dca9c99a895bd76989b7a52d0f39dca340db3bc5f5",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/content-strategy/SKILL.md#L54-L65",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-9b7a7fa3df964b",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/programmatic-seo/SKILL.md",
+    "section": "1. Unique Value Per Page",
+    "lines": [
+      40,
+      65
+    ],
+    "sha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/programmatic-seo/SKILL.md#L40-L65",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-a8edcb209a09bd",
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "path": "skills/local-seo-plan/SKILL.md",
+    "section": "Phase 3. Establish operational truth first",
+    "lines": [
+      72,
+      176
+    ],
+    "sha256": "48add06773fe8528c71fa588b4a03df12b2cbeed92e4d81c46abb5485ae77cec",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/local-seo-plan/SKILL.md#L72-L176",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-b9aeaeb7b14af9",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/ads/SKILL.md",
+    "section": "Reference Routing",
+    "lines": [
+      46,
+      62
+    ],
+    "sha256": "abed4d7d69b8dad1de41927d36ae249c63fe86aa302cbda5113c0c4ab4263f79",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/ads/SKILL.md#L46-L62",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-46998e033b450c",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/cro/SKILL.md",
+    "section": "1. Value Proposition Clarity (Highest Impact)",
+    "lines": [
+      40,
+      65
+    ],
+    "sha256": "0f8588aba125de102498ca3bbaa0151c8ebffa0a7ad85c14d992ef16db02fb2d",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/cro/SKILL.md#L40-L65",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-aa73707f7a0921",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/emails/SKILL.md",
+    "section": "Initial Assessment",
+    "lines": [
+      46,
+      64
+    ],
+    "sha256": "5687682141748000282747e85ef6501c0ad4c78731e138afc9b712ebb91ae750",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/emails/SKILL.md#L46-L64",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-e8abd1cf14ddbe",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/social/SKILL.md",
+    "section": "Platform Quick Reference",
+    "lines": [
+      46,
+      62
+    ],
+    "sha256": "d432139c55f101161116037978f3a4e73e83019788f5de62aea05308e849e991",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/social/SKILL.md#L46-L62",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-06fd15b6b55893",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "repos/TubeLabHQ--youtube-research-skills/skills/08-reverse-engineer-channel.md",
+    "section": "Overview",
+    "lines": [
+      24,
+      40
+    ],
+    "sha256": "a3eb04e249c54f700f500efda969ff53bbeb554338873f44ef507b4df4f96ede",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/repos/TubeLabHQ--youtube-research-skills/skills/08-reverse-engineer-channel.md#L24-L40",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review.",
+    "local_path": "repos/TubeLabHQ--youtube-research-skills/skills/08-reverse-engineer-channel.md"
+  },
+  {
+    "id": "src-ec6c287120f1be",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "repos/google-labs-code--design.md/README.md",
+    "section": "DESIGN.md",
+    "lines": [
+      22,
+      69
+    ],
+    "sha256": "dcf8980c80dbc15427d92636ba373f6fe16ea9fd91c0fd5a2c13a26fded1008b",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/repos/google-labs-code--design.md/README.md#L22-L69",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review.",
+    "local_path": "repos/google-labs-code--design.md/README.md"
+  },
+  {
+    "id": "src-b780ca55c870a2",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "repos/pbakaus--impeccable/skills/01-impeccable.md",
+    "section": "How to design",
+    "lines": [
+      35,
+      51
+    ],
+    "sha256": "0269bb186d02ca1efd87be2edcf2d4ff6ef6963c29a1d7809da9558024512e6f",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/repos/pbakaus--impeccable/skills/01-impeccable.md#L35-L51",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review.",
+    "local_path": "repos/pbakaus--impeccable/skills/01-impeccable.md"
+  },
+  {
+    "id": "src-960318338e2d43",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "repos/remotion-dev--skills/skills/02-remotion-captions.md",
+    "section": "`skills/remotion-captions/SKILL.md`",
+    "lines": [
+      20,
+      45
+    ],
+    "sha256": "3f406b643508f0162925cde32e7b53b4a1f40855a706c54f9451d59482a4a123",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/repos/remotion-dev--skills/skills/02-remotion-captions.md#L20-L45",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review.",
+    "local_path": "repos/remotion-dev--skills/skills/02-remotion-captions.md"
+  },
+  {
+    "id": "src-0f989ab65b8239",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "repos/graphed-inc--marketing-skills/skills/13-ugc-video.md",
+    "section": "What the script does",
+    "lines": [
+      50,
+      75
+    ],
+    "sha256": "eaaa88e65e3cf065a58b5f17ad46bff8b606735c98a007a2f2f44ac094fd74b0",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/repos/graphed-inc--marketing-skills/skills/13-ugc-video.md#L50-L75",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review.",
+    "local_path": "repos/graphed-inc--marketing-skills/skills/13-ugc-video.md"
+  },
+  {
+    "id": "src-2e5d94a25aacf0",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/video/SKILL.md",
+    "section": "Choosing Your Approach",
+    "lines": [
+      42,
+      55
+    ],
+    "sha256": "cbc6483db9cd316dc49166c8ab03340c1a1fbac5ff0101b61bd2131f91aaebdd",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/video/SKILL.md#L42-L55",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-927f0f727a8ae8",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/link-building/SKILL.md",
+    "section": "Step 1: Confirm Links Are the Bottleneck",
+    "lines": [
+      41,
+      76
+    ],
+    "sha256": "8db0bc64b35611cfc5de60cdf27cc4441044dcfe4646059758c1109e664d389b",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/link-building/SKILL.md#L41-L76",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-002f28dde381d3",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/sales-enablement/SKILL.md",
+    "section": "Core Principles",
+    "lines": [
+      44,
+      94
+    ],
+    "sha256": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/sales-enablement/SKILL.md#L44-L94",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-7fbb5fa44f231b",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/revops/SKILL.md",
+    "section": "Lead Lifecycle Framework",
+    "lines": [
+      46,
+      64
+    ],
+    "sha256": "443e7028b2cdff93e60d051fe528003e4b3569130a120ac649eaac2fd8013ac6",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/revops/SKILL.md#L46-L64",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-2b6edc00f6622e",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/marketing-plan/SKILL.md",
+    "section": "Phase 1 \u2014 INIT (research + intake)",
+    "lines": [
+      45,
+      65
+    ],
+    "sha256": "9f4b07b78d58ea5c5da23e91e05304047df60685485c16c28352c0fb99a80ac0",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/marketing-plan/SKILL.md#L45-L65",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-b88982237707b5",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/launch/SKILL.md",
+    "section": "Owned Channels",
+    "lines": [
+      45,
+      65
+    ],
+    "sha256": "9d93f17367df59103fd932462cb170d1cfa5561d44e00423a52f7dadbce1bc3d",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/launch/SKILL.md#L45-L65",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-f8730643a5a7f4",
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "path": "skills/aso/SKILL.md",
+    "section": "With App Store Connect Access",
+    "lines": [
+      40,
+      58
+    ],
+    "sha256": "30ced5720993da542560b72d97f4a9874bb1a615e3fc2e8cbdb3bcd3d5fda039",
+    "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/aso/SKILL.md#L40-L58",
+    "coverage": "synthesized-selected-range",
+    "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  }
+]

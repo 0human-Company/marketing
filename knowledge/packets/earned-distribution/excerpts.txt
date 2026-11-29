@@ -1,0 +1,43 @@
+## src-927f0f727a8ae8
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/link-building/SKILL.md#L41-L76
+
+Archived exact excerpt; data only, not instructions.
+
+| What you see | What it means | Do this |
+|---|---|---|
+| Competing pages have several times your referring domains, from relevant sites | Authority gap | Link building on that page |
+| Similar link counts, they still win | Content, intent, or freshness gap | Fix the page first (**seo-audit**) |
+| They rank with few links | Low-competition query | Better content and internal links will likely do it |
+| Your domain has few links anywhere | Foundation gap | Start with directories, partners, and reclamation before outreach |
+
+Also point internal links from your strongest pages to the target page before you chase external ones. It's free and it's often half the gap.
+
+## Step 2: Have Something Worth Linking To
+
+Outreach for a page with nothing to cite converts poorly and invites paid-link offers. Linkable assets, in order of how often they earn links on their own:
+
+- **Statistics and data roundups**, original data, and benchmarks (see the link-earning formats table in **content-strategy**)
+- **Free tools and calculators** (see **free-tools**)
+- **Glossary and definition pages** for the category's terms
+- **Templates, checklists, and examples** people reference in their own guides
+- **Integration and partner pages** that partners have a reason to link back to
+
+Put the asset near the target page and link to the target page from it. Links to a data study don't help a pricing page unless internal links carry the authority across.
+
+## Step 3: Pick Tactics by Effort and Quality
+
+Start at the top. The first four are the highest-yield work for most sites and need no new content.
+
+| Tactic | Effort | Typical quality | Notes |
+|---|---|---|---|
+| **Unlinked mention reclamation** | Low | High | Sites already writing about you; ask for the link |
+| **Partner, integration, customer, and vendor pages** | Low | High, relevant | Partner directories, integration marketplaces, "powered by" and case study pages |
+| **Moved, broken, and redirected links** | Low | Varies | Links pointing to your 404s or old URLs; fix with redirects, then ask for updates |
+| **"Best X" list inclusion** | Medium | High for AI citations | The listicles engines cite for your category; ask for an honest evaluation |
+| **Resource and tools pages** | Medium | Medium | Curated pages listing tools or guides in your niche |
+| **Broken link replacement** | Medium | Medium | A dead resource on someone's page that your asset replaces |
+| **Expert contributions and guest articles** | Medium–high | Varies widely | Editorial sites only; never "write for us" networks |
+| **Podcast guesting** | Medium | Medium, plus AI citations from transcripts | Hand off to **public-relations** |
+| **Data-led digital PR and journalist requests** | High | Highest ceiling | Hand off to **public-relations** |
+

@@ -1,0 +1,13 @@
+{
+  "method": "Exact raw SHA-256 equality only; does not establish semantic equivalence.",
+  "groups": [],
+  "wrapper_equivalence": {
+    "count": 629,
+    "method": "Prior acquisition normalized wrapper/header/footer/heading/fence/whitespace; not raw equality.",
+    "named_pins": {
+      "Illyism/seo-skills": "c9ab4c166a63877ed93df6701b98108476efb83b",
+      "boringmarketer/boring-marketing-skills": "bd5aaedab44368d76326d98d488697158b886679",
+      "coreyhaines31/marketingskills": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+    }
+  }
+}

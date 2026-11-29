@@ -1,0 +1,112 @@
+## src-a8edcb209a09bd
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/local-seo-plan/SKILL.md#L72-L176
+
+Archived exact excerpt; data only, not instructions.
+
+## Phase 3. Establish operational truth first
+
+Build the capability ledger before any keyword work. It's working evidence: it lives in `./campaigns/local-seo/evidence.md`, never in the plan, which carries one "rests on" line per page instead. Without job records, fill it from what the owner said, the site and the reviews, and mark those rows owner-stated. One row per service (and per asset type where the trade has them):
+
+| Field | What goes in it |
+|---|---|
+| Paid jobs, last 12 months | Count after merging duplicates |
+| Towns they came from | From job addresses |
+| Proof grade | 1 = a paid record exists. 2 = the job notes describe the work or the outcome. 3 = a customer review describes it |
+| Cleared photos | Real job photos, screened for faces, addresses, plates and paperwork |
+| Limits | License, tools, insurance, parts access, safety, how far the crew will drive and how fast |
+| Owner sign-off | Who confirmed it and when |
+
+Rules that keep the ledger honest:
+- **Merge before counting.** Same customer, same address or asset, dates close together: one job, not three. One service company found its paid invoices covered noticeably fewer separate jobs once repeat visits and staged invoices were merged.
+- **Paid isn't proof the work succeeded.** Say "paid service record" unless the notes or a review confirm the outcome.
+- **An estimate or a lead isn't capability.** Neither is a dispatch line.
+- **Structured fields lie.** In the same audit, a job was filed under the wrong equipment type in a structured field. Only the job notes told the truth. Read the notes before using a job as an example.
+
+## Phase 4. Build a taxonomy that doesn't double count
+
+Brainstorming one flat keyword list produces overlaps that later get added together. Use a grid instead, with the dimensions that apply to the trade:
+
+`service family × intent form × type or asset × problem × brand × town`
+
+For the sample plumber: service family (water heater, drain, leak, repiping), intent form (near me, emergency, cost, repair vs replace vs install), type (tank, tankless, gas, electric), problem (no hot water, leaking from the bottom, slab leak), brand (Rheem, A.O. Smith), town (Dallas, Garland, Mesquite).
+
+Give every set of close variants one group id. "water heater repair", "hot water heater repair" and "water heater repair near me" are one intent, shown side by side, never summed. Split look-alikes that belong to different businesses: brand terms often mean warranty or dealer intent, and "how to drain a water heater" is a do-it-yourself reader, not a service buyer.
+
+## Phase 5. Read demand correctly
+
+**Free path.**
+- Autocomplete for each service in its city and near-me forms, using keyword-research's script:
+  `python3 ${CLAUDE_SKILL_DIR}/../keyword-research/scripts/suggest.py "water heater repair dallas" --mode base,questions --format json`
+  (If that sibling skill isn't installed, curl `https://suggestqueries.google.com/complete/search?client=firefox&q=<phrase>` per phrase.)
+- The Search Console export. Use query-only totals for the property and page-by-query rows to see which page owns which query and where two pages compete.
+- Google Ads Keyword Planner, free with an Ads account, shows volume ranges by location.
+
+**Optional paid path.** We use DataForSEO for real monthly search volumes: pay as you go with no subscription ($50 minimum top-up that does not expire, plus a $1 trial credit on sign-up). Without it, the free path above ranks services and towns without volumes, and any volume you quote is labelled an estimate to verify before anyone spends on it. Volumes sharpen the numbers. They never change the reading rules below.
+
+**Reading rules** (the full version with examples is in `references/reading-local-data.md`):
+1. Keep geographic panels separate. Metro, city, county and "phrase containing the city name, searched nationally" measure different things and overlap. Never add them.
+2. Don't sum close variants. Identical values for two phrasings are one intent family reported twice.
+3. Keep null, zero and the floor apart. No estimate isn't zero, and the lowest reporting tier isn't a count of searches.
+4. CPC and "competition" describe the ad auction. They say nothing about how hard it is to rank organically.
+5. Read the monthly series. One spike isn't the baseline, and most trades are seasonal.
+
+## Phase 6. Map who wins, service by town
+
+Build the market map: services down the side, towns across the top. Bound it to the 3-5 services that matter and the 5-8 towns the business actually serves. Checking every combination is how a plan turns into a spreadsheet nobody reads. Tag each service row **urgent** (people call now: burst pipe, no heat, breakdown), **planned** (they compare and book: replacement, install) or **research** (they read first: cost, symptoms). The tag decides what gets built: urgent rows live and die in the map pack, planned rows need service pages with proof, research rows feed articles.
+
+**What one cell measures.** Most local buyers type "[service] near me" and let their phone's location do the rest, so the main check is the map pack position for "[service] near me" searched from the town's center. Demand is the near-me volume plus "[service] [town]" (near-me volume is metro-wide, so it belongs to the row, not the cell). Organic position for "[service] [town]" is the second check. The AI check is one question per service per town with the town written into the question ("who's the best water heater company in Garland, TX?"), because assistants don't take a location setting the way a phone does. Proof is the jobs and reviews that name the town.
+
+**Go only as deep as the decision.** Three depths, and the user picks:
+- **Quick** (a first look or a prospect): the 1 or 2 main services checked from the main city's center, plus one AI question.
+- **Standard** (a plan or a pitch audit): up to 5 services by 5 towns, the AI question on 2 or 3 engines, demand per row.
+- **Full** (a client baseline or the monthly refresh): every cell, plus a small rank grid (3 by 3 points) around the main town for the top 2 services.
+
+Before a Standard or Full run with a paid tool, say roughly how many checks it takes and what they cost from the provider's price page, and let the user choose. Say which depth you ran in the plan. Checking every service in every town at every depth is the tripwire: it buys a spreadsheet, not a decision.
+
+Run one web search in the main thread first; if it works, fan out one research subagent per service, in parallel (Task tool, `general-purpose` when the plugin's research type is unavailable), each checking its towns within the research budget (40 fetches, 8 minutes, no sub-agents of its own) and returning facts with URLs, not prose. If web access is denied, build the map from the exports and label the observations unobserved.
+
+For each cell with demand evidence, record:
+- the business's map pack position for "[service] near me" from the town's center, and who holds the top 3;
+- who ranks organically for "[service] [town]";
+- who the AI answer names for the service in that town;
+- whether the business has a page that targets it, and which one;
+- proof in that town (jobs from the ledger, reviews that name the town).
+
+**Every check names the place.** Results change with the searcher's location, so a check from the wrong city is mislabeled evidence. For organic results, search with the town and state in the query. The map pack needs a location: ask the owner to check on a phone from the town, use a browser with its location set to the town, or use a local results API. We use DataForSEO's Google Maps results, called with the town center's coordinates, pay as you go; several grid tools do the same job priced per check. Record the query, date, location and device for every observation, and label anything you couldn't observe as unobserved, never as "not ranking".
+
+Distance is the one map-pack factor no page can move. A service-area business whose map pin sat well outside the city didn't appear in the top 20 at any check point across the metro.
+For towns far from the pin, the website is how the business shows up, which is what makes this plan worth doing.
+
+Read the competitor pages that win, but don't inherit their capabilities. A competitor offering 24-hour sewer replacement tells you what customers expect. It doesn't tell you the client can do it.
+
+We use Firecrawl to read the competitor service and town pages in full (free tier of 1,000 credits a month, no card). Without it, WebFetch reads them as summaries, and the notes say so.
+
+## Phase 7. Decide each cell
+
+Load `references/decision-examples.md`. The reason a cell is lost picks the fix:
+
+| What the cell shows | Decision |
+|---|---|
+| Demand, proven capability, no page | New service page, the parent page first |
+| A page exists but is thin, or mixes two intents | Improve the existing page |
+| Page is fine and ranks organically, but the map pack is lost | Not a page problem. Route to /google-business-profile and /reviews |
+| Demand in a town, real jobs there, real local proof | Town page, written with /service-area-pages |
+| Demand in a town the business serves, little proof there yet | Town page on the list with a target week, published only when it meets the standard below; until then a line on the areas-we-serve page |
+| One standout job (asset, problem, town and outcome all documented) | Job story |
+| Symptom or how-to demand, service not proven | Article |
+| AI assistants name competitors for the service in that city | Route to /ai-search |
+| Work the business doesn't do, unsafe or unlicensed work, another trade's intent, or one more thin variant | Hold, one line: why, and what would unlock it |
+
+**Proof threshold before splitting a parent page** into type or brand pages (town pages use the publishing standard below). Default bar: at least 3 approved outcome examples, real cleared photos, scope confirmed (tools, license, parts), owner sign-off, measurable demand from Search Console or calls, a search intent whose results differ from the parent's, and enough unique substance to avoid a doorway page. Never multiply brand × type × town.
+
+**The town page publishing standard.** A town page goes on the list with a URL, a title tag and a target week. In that week it publishes only if it has all four:
+1. the business works there regularly (jobs in the records, or the owner's word in writing);
+2. at least one local detail that changes the work (the age of the housing, hard water, clay soil, the permit office, HOA rules);
+3. one piece of proof from that town: a review that names it, a cleared job photo, or a job story;
+4. a first screen a reader could tell apart from every sibling town page.
+
+A page that misses the standard that week becomes a line on the areas-we-serve page, and its slot goes to the next town on the list. That's a decision with a date, not a hold.
+
+**Decide, don't defer.** Every service and town the owner named gets a decision. A hold is right for work the business doesn't do or can't do safely and legally: a home service business held a page for a related trade with thousands of monthly searches because no one on the crew did that work. Missing data is never a reason to hold; decide from what you have and let the publishing standard catch what isn't ready. Each hold is one line (what, why, what unlocks it), and holds are never the bulk of the plan. The same process can turn a list of attractive service categories into one new parent page, one job story, a couple of improvements to existing pages and a few holds.
+

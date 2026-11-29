@@ -1,0 +1,31 @@
+{
+  "topic": "ai-discovery",
+  "ask": "packets/ai-discovery/ask.txt",
+  "attachments": [
+    "topics/ai-discovery.md",
+    "shared/research-evidence.md",
+    "shared/positioning-offers.md",
+    "shared/voice-editorial.md",
+    "shared/measurement.md",
+    "packets/ai-discovery/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-473d397a18312d",
+    "src-43d793d898761b",
+    "src-b31bc6b12400e2",
+    "src-f35dd0ce5be358"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-29",
+  "family_count": 18,
+  "shared": 4,
+  "topics": 14,
+  "named_skills": 116,
+  "source_selections": 37,
+  "archive_originals": 1174,
+  "mapping": "implementation mapping from actual Astra final; prior direct mapping unrecovered",
+  "no_model_invocation": true
+}

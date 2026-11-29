@@ -1,0 +1,28 @@
+{
+  "topic": "technical-search",
+  "ask": "packets/technical-search/ask.txt",
+  "attachments": [
+    "topics/technical-search.md",
+    "shared/research-evidence.md",
+    "shared/positioning-offers.md",
+    "shared/voice-editorial.md",
+    "shared/measurement.md",
+    "packets/technical-search/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-f1a8de9df7874b"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}

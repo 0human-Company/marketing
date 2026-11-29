@@ -1,0 +1,32 @@
+{
+  "topic": "creative-production",
+  "ask": "packets/creative-production/ask.txt",
+  "attachments": [
+    "topics/creative-production.md",
+    "shared/research-evidence.md",
+    "shared/positioning-offers.md",
+    "shared/voice-editorial.md",
+    "shared/measurement.md",
+    "packets/creative-production/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-ec6c287120f1be",
+    "src-b780ca55c870a2",
+    "src-960318338e2d43",
+    "src-0f989ab65b8239",
+    "src-2e5d94a25aacf0"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}
