@@ -252,7 +252,12 @@
   "validation": {
     "export_integrity": "10/10 generated procedure bodies byte-identical; portable name/description metadata only",
     "static_envelope": "PASS",
-    "live_agentos_skill_read": "not performed",
-    "live_company_installation": "not performed"
+    "live_agentos_skill_read": "not performed;owner session login403",
+    "live_company_installation": "not performed",
+    "local_source_runtime_compatibility": "PASS10skills6rolecatalogs;mockBrainOS",
+    "independent_synthetic_role_exercises": "PASS6roles;parent reviewed full outputs",
+    "runtime_source_commit": "d0c2cb42fdf95e2317d85cc5c6b11da1c9a8bb1e",
+    "resolver_sha256": "eeb3418da1373c1a3e37507e10db6664c8f157957018748752feda9d4dc41bf0",
+    "details": "VALIDATION.md"
   }
 }

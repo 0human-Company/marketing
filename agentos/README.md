@@ -23,6 +23,8 @@ The bundle preserves company facts in BrainOS rather than baking in prices, clie
 
 ## Compatibility and acceptance
 
+[Validation results](VALIDATION.md): all ten skills loaded through the local source-based harness; six independent synthetic role exercises passed. These are not managed-cloud runs.
+
 Each skill has one Markdown file, no scripts, dependencies or required support files. Static checks verify name/description/main-size bounds and byte-for-byte generated-procedure preservation. Shared and per-role additions stay small: three to four new effective skills per specialist. Before import, combine these with the actual existing catalog to check the 24-entry and 120,000-character launch-input limits; storage acceptance alone does not prove runtime loading.
 
 A future authorized import should preserve existing versions for rollback, use the supported tenant-scoped file interface with conflict/version protection, read back the exact content, and verify a fresh run can call `skill_read` for the right skill and produce a useful representative result. AgentOS loading and current-cloud behavior are separate from static file validity. This repository delivery does not claim live installation or an agent acceptance run.
