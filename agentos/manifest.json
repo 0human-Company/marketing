@@ -1,0 +1,263 @@
+{
+  "schema": "agentos-marketing-pack.v1",
+  "created_at": "2026-11-29T17:23:41.525484+00:00",
+  "target_workspace": "AEO Engine",
+  "source_repository": "0human-Company/marketing",
+  "base_commit": "f1c1ad970c3229d0a78f86e37bda5c256d585a5e",
+  "base_tree": "37af95b76171be473623d1b0301846b7405b810e",
+  "delivery": "portable Markdown files only",
+  "activation": "not installed in AgentOS",
+  "skills": [
+    {
+      "name": "marketing-evidence",
+      "description": "Research buyer needs and evaluate marketing claims with traceable evidence; use for audience, competitor and message research.",
+      "scope": "company",
+      "agents": [
+        "sentinel",
+        "scout",
+        "rally",
+        "pixel",
+        "patch",
+        "storm"
+      ],
+      "file": "skills/marketing-evidence/SKILL.md",
+      "agentos_path": "skills/marketing-evidence/SKILL.md",
+      "sha256": "780bc77c2366c4e18e388cf351544077938180d22b5d6d8942011b3ec47c5564",
+      "bytes": 3003,
+      "characters": 3001,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "ce16da32e5acacfa624c3e3adace62a462ff0e2a56dd4b42e37d1f37f70f7270",
+      "original_hash": "b5aa59f98e3e257e0011190531233bca4ffe9d3889e1a1a86364e5f86a4b8217",
+      "exported_hash": "780bc77c2366c4e18e388cf351544077938180d22b5d6d8942011b3ec47c5564",
+      "body_equal": true
+    },
+    {
+      "name": "marketing-measurement",
+      "description": "Define funnel metrics, compare campaign performance and design bounded tests without confusing attribution with causation.",
+      "scope": "company",
+      "agents": [
+        "sentinel",
+        "scout",
+        "rally",
+        "pixel",
+        "patch",
+        "storm"
+      ],
+      "file": "skills/marketing-measurement/SKILL.md",
+      "agentos_path": "skills/marketing-measurement/SKILL.md",
+      "sha256": "6c83822b19618e5deeeb689c0ca90cf58f08b0807654c5f15e84d005bbd5d039",
+      "bytes": 2931,
+      "characters": 2911,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "2f0831da2fc894a9105b8dcaa83cbd7ede06df20640947c41e05009a45aedd14",
+      "original_hash": "91829b544d604a007e20af13fcb9b8499967f5450a4afa195f9a56ee0841d102",
+      "exported_hash": "6c83822b19618e5deeeb689c0ca90cf58f08b0807654c5f15e84d005bbd5d039",
+      "body_equal": true
+    },
+    {
+      "name": "growth-workstream",
+      "description": "Sequence a cross-role growth plan, route specialist work and review results against business evidence and dependencies.",
+      "scope": "agent",
+      "agents": [
+        "sentinel"
+      ],
+      "file": "agents/sentinel/skills/growth-workstream/SKILL.md",
+      "agentos_path": "agents/sentinel/skills/growth-workstream/SKILL.md",
+      "sha256": "4aac934f0507ca6fe295ace70a37b43caec623fff74892be662396abfaab2819",
+      "bytes": 2868,
+      "characters": 2856,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "c01beab5e3e543378b20b5eb032526e571a8355a0d631985414909db5b48fe91",
+      "original_hash": "f31309e1bc5fb8986a72d952cca5de9c90c9ab21149630f8002f80695c643bbd",
+      "exported_hash": "4aac934f0507ca6fe295ace70a37b43caec623fff74892be662396abfaab2819",
+      "body_equal": true
+    },
+    {
+      "name": "search-opportunity",
+      "description": "Turn keyword, SERP and local capability evidence into prioritized search opportunities and differentiated content briefs.",
+      "scope": "agent",
+      "agents": [
+        "scout"
+      ],
+      "file": "agents/scout/skills/search-opportunity/SKILL.md",
+      "agentos_path": "agents/scout/skills/search-opportunity/SKILL.md",
+      "sha256": "06ed879365fe5ad9c3ce91cd0585d56825613e1f96d8ea66e4a597a06b07e4a9",
+      "bytes": 3255,
+      "characters": 3244,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "9383a362f92da8959e0e4289f061a91cff4a7454b657698a7d5090bf9b8b4963",
+      "original_hash": "e657d80d71f8ddd18387d4acb4dff414b60a0531714234086f439cfdf56062f7",
+      "exported_hash": "06ed879365fe5ad9c3ce91cd0585d56825613e1f96d8ea66e4a597a06b07e4a9",
+      "body_equal": true
+    },
+    {
+      "name": "ai-visibility-review",
+      "description": "Audit observed AI citations, mentions and answer accuracy, then propose evidence-backed discovery improvements without promised ranking lifts.",
+      "scope": "agent",
+      "agents": [
+        "scout"
+      ],
+      "file": "agents/scout/skills/ai-visibility-review/SKILL.md",
+      "agentos_path": "agents/scout/skills/ai-visibility-review/SKILL.md",
+      "sha256": "d0029fd61efe47bf6ee3bdb80eb022e546117863c27224ee68b6222c177b414c",
+      "bytes": 3048,
+      "characters": 3030,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "cb602700e75d89d9683f4d7301952a63fc2f61d74ac86ffbd532969b9e2f6425",
+      "original_hash": "702217681eaf8c8da1d0b9ddb8aea54a53e950d025459aee52ec3c5e99cd44b7",
+      "exported_hash": "d0029fd61efe47bf6ee3bdb80eb022e546117863c27224ee68b6222c177b414c",
+      "body_equal": true
+    },
+    {
+      "name": "campaign-positioning",
+      "description": "Develop a differentiated offer and channel-ready campaign plan from buyer evidence, economics and a measurable conversion path.",
+      "scope": "agent",
+      "agents": [
+        "rally"
+      ],
+      "file": "agents/rally/skills/campaign-positioning/SKILL.md",
+      "agentos_path": "agents/rally/skills/campaign-positioning/SKILL.md",
+      "sha256": "810b9980829f52cc0bb61c2f64ceabb435262b45638ebd79b5434e04b9b57eba",
+      "bytes": 3349,
+      "characters": 3337,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "90e794a5c09b340bd6c7b6effc4f3243c176016164a2f7cb9755765ce2b098c8",
+      "original_hash": "f581a755e724c9781107c1a5509c52a8e90da2c91cb4e71935cae23ceb2a77c7",
+      "exported_hash": "810b9980829f52cc0bb61c2f64ceabb435262b45638ebd79b5434e04b9b57eba",
+      "body_equal": true
+    },
+    {
+      "name": "conversion-editorial",
+      "description": "Write or refine marketing copy and diagnose page-conversion friction while preserving voice, edit scope and supportable claims.",
+      "scope": "agent",
+      "agents": [
+        "rally"
+      ],
+      "file": "agents/rally/skills/conversion-editorial/SKILL.md",
+      "agentos_path": "agents/rally/skills/conversion-editorial/SKILL.md",
+      "sha256": "d9cc61089fd2bcbce09791d8daaa4a5303c6c9975c5a91c6bb3f8a76224ea82f",
+      "bytes": 3129,
+      "characters": 3117,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "e4d067287002f40d07ec5770fea5fc07cd5f031bba766f2663b98facb6cedfd9",
+      "original_hash": "332590571851562359d93f22b7a5366e79f51fac1f244805fedc5dc6d99899a7",
+      "exported_hash": "d9cc61089fd2bcbce09791d8daaa4a5303c6c9975c5a91c6bb3f8a76224ea82f",
+      "body_equal": true
+    },
+    {
+      "name": "marketing-creative-brief",
+      "description": "Create brand-consistent campaign visuals, report layouts and video briefs with concrete artifact-level quality checks.",
+      "scope": "agent",
+      "agents": [
+        "pixel"
+      ],
+      "file": "agents/pixel/skills/marketing-creative-brief/SKILL.md",
+      "agentos_path": "agents/pixel/skills/marketing-creative-brief/SKILL.md",
+      "sha256": "4b098fcaa1f920f7a2f4a41be00bf1f43d4f9ad11803229b13edfdb3d0c3b5c0",
+      "bytes": 3383,
+      "characters": 3373,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "ac02356eaf906f084b4e5ff65f0b80ef8c14431412f3daa42a319f8030e8b95c",
+      "original_hash": "652467c20fca990d9e20ce1d3ae3b350bf0949dfb4999831490ae2bf6bfe9396",
+      "exported_hash": "4b098fcaa1f920f7a2f4a41be00bf1f43d4f9ad11803229b13edfdb3d0c3b5c0",
+      "body_equal": true
+    },
+    {
+      "name": "technical-search-triage",
+      "description": "Diagnose crawl, render, index, canonical, internal-link and structured-data issues, then prepare the smallest verified site fix.",
+      "scope": "agent",
+      "agents": [
+        "patch"
+      ],
+      "file": "agents/patch/skills/technical-search-triage/SKILL.md",
+      "agentos_path": "agents/patch/skills/technical-search-triage/SKILL.md",
+      "sha256": "edf773df61e23842f2fe086045815ba4a1413512b712d58fff3afb4273eb1ebc",
+      "bytes": 3403,
+      "characters": 3395,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "2416a2819f59de4143fa6ea42c45f0d85c42b0cefc192766ea05b13c668d86a1",
+      "original_hash": "4bc0292a8f1b90034befc3a79e6c4702c05cd5d794512b891c37686cb07d1028",
+      "exported_hash": "edf773df61e23842f2fe086045815ba4a1413512b712d58fff3afb4273eb1ebc",
+      "body_equal": true
+    },
+    {
+      "name": "deal-evidence-prep",
+      "description": "Prepare qualified account and deal briefs, handle live objections and diagnose pipeline handoff leaks using defensible evidence.",
+      "scope": "agent",
+      "agents": [
+        "storm"
+      ],
+      "file": "agents/storm/skills/deal-evidence-prep/SKILL.md",
+      "agentos_path": "agents/storm/skills/deal-evidence-prep/SKILL.md",
+      "sha256": "57815960e4a042cf66092775cbd38e737641c91d1533a5361daab27d3c533d42",
+      "bytes": 3464,
+      "characters": 3446,
+      "files": 1,
+      "export": "portable name/description frontmatter; generated procedure body unchanged",
+      "support_files": [],
+      "body_sha256": "7f033bbef98e73148a52074005586d3d025cf687f356665da0e32ea6097306c2",
+      "original_hash": "7b1bb7bca1aa29dbd5f2b44e4e0cb3e325e10ae1ab7c122eb26787fa8015e72a",
+      "exported_hash": "57815960e4a042cf66092775cbd38e737641c91d1533a5361daab27d3c533d42",
+      "body_equal": true
+    }
+  ],
+  "assignment_counts": {
+    "sentinel": 3,
+    "scout": 4,
+    "rally": 4,
+    "pixel": 3,
+    "patch": 3,
+    "storm": 3
+  },
+  "limits": {
+    "skill_chars_max": 20000,
+    "files_per_skill_max": 12,
+    "company_input_chars_max": 120000,
+    "effective_catalog_max": 24
+  },
+  "totals": {
+    "skills": 10,
+    "characters": 31710,
+    "bytes": 31833
+  },
+  "source_pins": {
+    "Illyism/seo-skills": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "boringmarketer/boring-marketing-skills": "bd5aaedab44368d76326d98d488697158b886679",
+    "coreyhaines31/marketingskills": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+  },
+  "coverage": "Practical synthesis of selected methods from18 canonical families;not exhaustive116-skill semantic review. ASO-specific deeper references remain source-only.",
+  "unchanged_authority": [
+    "No grant/budget/model/credential changes",
+    "No sends/publication/deployment authorization",
+    "Company/client facts remain in authorized company sources"
+  ],
+  "validation": {
+    "export_integrity": "10/10 generated procedure bodies byte-identical; portable name/description metadata only",
+    "static_envelope": "PASS",
+    "live_agentos_skill_read": "not performed;owner session login403",
+    "live_company_installation": "not performed",
+    "local_source_runtime_compatibility": "PASS10skills6rolecatalogs;mockBrainOS",
+    "independent_synthetic_role_exercises": "PASS6roles;parent reviewed full outputs",
+    "runtime_source_commit": "d0c2cb42fdf95e2317d85cc5c6b11da1c9a8bb1e",
+    "resolver_sha256": "eeb3418da1373c1a3e37507e10db6664c8f157957018748752feda9d4dc41bf0",
+    "details": "VALIDATION.md"
+  }
+}
