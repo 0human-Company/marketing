@@ -1,0 +1,968 @@
+[
+ {
+  "item": 101,
+  "file": "101-t2-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2126346065297223680/vid/avc1/1280x720/7PWCPLloavF4rDzW.mp4"
+ },
+ {
+  "item": 104,
+  "file": "104-emb831615-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2085020053234421761/vid/avc1/1280x720/FCauV-G6gQ2BESwx.mp4?tag=29"
+ },
+ {
+  "item": 104,
+  "file": "104-emb307471-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2082870837221158912/vid/avc1/1280x720/S0Ze5kC-wwBt7EUb.mp4?tag=29"
+ },
+ {
+  "item": 104,
+  "file": "104-emb133415-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2033906951063801860/vid/avc1/1280x720/CqU4rnT80aPyn1MD.mp4?tag=21"
+ },
+ {
+  "item": 104,
+  "file": "104-emb696194-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2053875230091919360/vid/avc1/1280x720/UdQ-V1aRQYsR3KNQ.mp4?tag=14"
+ },
+ {
+  "item": 121,
+  "file": "121q-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2126360331513372672/vid/avc1/1280x720/BPJ74W1cU1Qd3rUS.mp4?tag=29"
+ },
+ {
+  "item": 14,
+  "file": "014-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123104409131347968/vid/avc1/890x720/qPLn_qMGcT8xSkpM.mp4?tag=29"
+ },
+ {
+  "item": 14,
+  "file": "014-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123104502060351488/vid/avc1/720x1280/gn1r4pcGnWkGY8Pq.mp4?tag=29"
+ },
+ {
+  "item": 14,
+  "file": "014-vid-03.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123104789307248640/vid/avc1/890x720/vrIZpYWLbG8ocNXJ.mp4?tag=29"
+ },
+ {
+  "item": 14,
+  "file": "014-vid-04.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123106532996902912/vid/avc1/720x1320/ECrS8Bm83WHQlFnY.mp4?tag=29"
+ },
+ {
+  "item": 14,
+  "file": "014-vid-05.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123105149564432384/vid/avc1/720x1280/tq8ocY2uAr5gdKU1.mp4?tag=29"
+ },
+ {
+  "item": 55,
+  "file": "055-slack-F0CKRAP9UA3.jpg",
+  "kind": "image",
+  "note": "no original URL recorded in the compendium"
+ },
+ {
+  "item": 62,
+  "file": "062-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2124601144181735424/vid/avc1/1280x720/XouBUHq9DexP68CL.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122785287893913601/vid/avc1/1280x720/doqdKbXWgu-tZ4MQ.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-03.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122785469419204608/vid/avc1/1280x720/z76GFEQHSs3-ZFbI.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-04.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122785660767506432/vid/avc1/1280x720/NUGDMW5qSsRS69k0.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-05.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122786037420154881/vid/avc1/1280x720/cgmv2a7nKe8Lo7Me.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-06.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122786259038875648/vid/avc1/1280x720/ThhaffhJeRud7EQa.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-07.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122786516485193728/vid/avc1/1280x720/oD1dACpOmpaeKLZt.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-08.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122786712719880192/vid/avc1/1280x720/GH0TUSdGbPxIqqrL.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-09.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122786910909108224/vid/avc1/1280x720/UQ2-KrbSTPJY43lw.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-10.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122787108335042560/vid/avc1/1280x720/Q3WR7iA2RUDPehof.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-11.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122787344872775680/vid/avc1/1280x720/xwTjMBFcxYcgKcSm.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-12.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122787588922593280/vid/avc1/1280x720/-LCH0uh2yr8EF96R.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-13.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122787848667426816/vid/avc1/1280x720/AReCJIxRbXbDo4Kd.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-14.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122788038749179904/vid/avc1/1280x720/nPuPmDiW3Nxenwux.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-15.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122788270182367232/vid/avc1/1280x720/KYNcH8_EaPO0Eijj.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-16.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122788456212410368/vid/avc1/1280x720/51XVpxJkEeFIpzzZ.mp4?tag=29"
+ },
+ {
+  "item": 34,
+  "file": "034-vid-17.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2122788654179303424/vid/avc1/1280x720/pkCttDw8ib7lJskY.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123115891978129408/vid/avc1/720x1558/agoskyCj3fKyTR-_.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123119164432785408/vid/avc1/720x1558/dpqSc-ZgS1MB0BJM.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-03.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123119280598257664/vid/avc1/720x1558/Aak42eNxdLSCC4r6.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-04.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123119480997875712/vid/avc1/720x1558/99Zo1uemacYL4oB1.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-emb549608-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2112904190427009025/vid/avc1/720x1558/vJZXRckXIQzyWlwI.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-05.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123119767447867392/vid/avc1/720x1558/C3qahR7qFZ_WI6ej.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-06.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123119891330797568/vid/avc1/720x1558/-i5y1Tz1SS2SF4aL.mp4?tag=29"
+ },
+ {
+  "item": 102,
+  "file": "102-vid-07.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123120015415136256/vid/avc1/720x1558/cUwTMNAYwpZVHXyg.mp4?tag=29"
+ },
+ {
+  "item": 129,
+  "file": "129-vid-11.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2125962099742408705/vid/avc1/1232x720/AVIkGsA4AjjV3gQk.mp4?tag=29"
+ },
+ {
+  "item": 130,
+  "file": "130-emb770154-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2049952695310536704/vid/avc1/720x1280/wb0AtuCeu94a9Hzf.mp4?tag=27"
+ },
+ {
+  "item": 5,
+  "file": "005-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123040618725117952/vid/avc1/720x900/urnJXSQpUneB35Ls.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120191814703431680/vid/avc1/1280x720/JSNnDOK29Pr9Hrnz.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193012584099840/vid/avc1/1280x720/3swb0KKvoYii2Ikr.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-03.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193215932379136/vid/avc1/1280x720/XCHt_P7vM-uiwBAr.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-04.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193428289966080/vid/avc1/1280x720/9PI_lVIM-21-HKUg.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-05.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193722168016896/vid/avc1/1280x720/yJuMH3zR6l8_2BHX.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-06.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120194190575325184/vid/avc1/1280x720/W7mX59NdSZ4ge8_e.mp4?tag=29"
+ },
+ {
+  "item": 5,
+  "file": "005q-vid-07.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120194493496377344/vid/avc1/1280x720/_7I-R45W5T345ori.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123397979977449472/vid/avc1/720x900/f2CenZ1AHbpPoOzG.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb947466-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120131789054156800/vid/avc1/1280x720/E_n4ckNaBdKmxmYU.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb622581-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120197953780613120/vid/avc1/720x720/XW84yHlBGTZcH8IK.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb954137-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120331464747446272/vid/avc1/1152x720/z-daEGgO698QyATz.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb615271-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187656881516544/vid/avc1/1280x720/IZBkfP1KYv4Uzx2S.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb964113-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187442615521280/vid/avc1/720x900/oLAX06uREas11xmu.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb324566-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb128277-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120175906501345281/vid/avc1/1268x720/IHDX20wOAmEjW-uG.mp4?tag=16"
+ },
+ {
+  "item": 8,
+  "file": "008-emb059127-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876518524370944/vid/avc1/1282x720/mkNkqHvNgYlo_g-N.mp4?tag=29"
+ },
+ {
+  "item": 8,
+  "file": "008-emb383572-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/572x360/nEbA27lIh0_n1pTO.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123129525605179392/vid/avc1/720x900/2ThXxcf1nlXKhjdl.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115149518282821632/vid/avc1/720x1280/3ht_6x8dFHg_rt_9.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009-emb890900-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2102432417352929280/vid/avc1/1280x720/HoXazX3unCQX2Mrb.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115157446935117824/vid/avc1/1280x720/5X9WcWVfasRvvohO.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-05.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115157667047956481/vid/avc1/1280x720/NmUGiq51gkw0WLjq.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-07.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115157777257574400/vid/avc1/1278x720/7Web--w6XpX-1grF.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009-emb879448-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2102457816820916224/vid/avc1/1074x720/hzVAQ9-_Y5T6Q1qb.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-09.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115157888607846400/vid/avc1/1280x720/p4wUbnmXZctR6rBA.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-11.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115157994392494080/vid/avc1/1280x720/5hGbR5FwhvzHzMDW.mp4?tag=29"
+ },
+ {
+  "item": 9,
+  "file": "009q-vid-13.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2115158357212352512/vid/avc1/1280x720/Zfc564KE3yOrbHyu.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123704648640925696/vid/avc1/720x900/DVMLXsU153_BfVCp.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb036047-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876453340782592/vid/avc1/1280x720/rRunWSoJ9NWMckX-.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb923874-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120233931744391168/vid/avc1/1280x720/vyhdkttqbnn_UUR1.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb615271-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187656881516544/vid/avc1/1280x720/IZBkfP1KYv4Uzx2S.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb863601-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120110722365763584/vid/avc1/1030x720/-4OcH9KX1J7G4FPx.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb158459-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119846592782163968/vid/avc1/1280x720/Kk6FLNerzvonRJC4.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb892403-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119882296148811776/vid/avc1/640x360/IFXPEmaKaDF2rHhJ.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb964113-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187442615521280/vid/avc1/720x900/oLAX06uREas11xmu.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb324566-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb622581-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120197953780613120/vid/avc1/720x720/XW84yHlBGTZcH8IK.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb947466-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120131789054156800/vid/avc1/1280x720/E_n4ckNaBdKmxmYU.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb059127-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876518524370944/vid/avc1/1282x720/mkNkqHvNgYlo_g-N.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb245180-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119907107449544704/vid/avc1/720x720/ES5Ojrtu5OV8HhcP.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "016-emb594532-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120339928337031168/vid/avc1/1280x720/gZUjve_3gND7-iHi.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb954137-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120331464747446272/vid/avc1/1152x720/z-daEGgO698QyATz.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb383572-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/572x360/nEbA27lIh0_n1pTO.mp4?tag=29"
+ },
+ {
+  "item": 16,
+  "file": "008-emb128277-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120175906501345281/vid/avc1/1268x720/IHDX20wOAmEjW-uG.mp4?tag=16"
+ },
+ {
+  "item": 19,
+  "file": "019-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123750735162589184/vid/avc1/720x900/rZAEdnli3OKpgnF5.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb947466-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120131789054156800/vid/avc1/1280x720/E_n4ckNaBdKmxmYU.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb622581-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120197953780613120/vid/avc1/720x720/XW84yHlBGTZcH8IK.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb954137-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120331464747446272/vid/avc1/1152x720/z-daEGgO698QyATz.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb615271-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187656881516544/vid/avc1/1280x720/IZBkfP1KYv4Uzx2S.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb964113-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187442615521280/vid/avc1/720x900/oLAX06uREas11xmu.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb324566-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb128277-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120175906501345281/vid/avc1/1268x720/IHDX20wOAmEjW-uG.mp4?tag=16"
+ },
+ {
+  "item": 19,
+  "file": "008-emb059127-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876518524370944/vid/avc1/1282x720/mkNkqHvNgYlo_g-N.mp4?tag=29"
+ },
+ {
+  "item": 19,
+  "file": "008-emb383572-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/572x360/nEbA27lIh0_n1pTO.mp4?tag=29"
+ },
+ {
+  "item": 26,
+  "file": "026-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123916048483160065/vid/avc1/720x960/4StPWUatovaU5hoQ.mp4?tag=29"
+ },
+ {
+  "item": 28,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 28,
+  "file": "028-emb577163-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119916822719840256/vid/avc1/1280x720/lEbniPMiC8aWDbWF.mp4?tag=29"
+ },
+ {
+  "item": 28,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 28,
+  "file": "028-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2124105567606095872/vid/avc1/720x900/DxaEfaKbaWOEBb3y.mp4?tag=29"
+ },
+ {
+  "item": 28,
+  "file": "028-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2124105418381172736/vid/avc1/720x900/jzen8XJMIL1IgHzF.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb947466-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120131789054156800/vid/avc1/1280x720/E_n4ckNaBdKmxmYU.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb622581-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120197953780613120/vid/avc1/720x720/XW84yHlBGTZcH8IK.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb954137-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120331464747446272/vid/avc1/1152x720/z-daEGgO698QyATz.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb615271-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187656881516544/vid/avc1/1280x720/IZBkfP1KYv4Uzx2S.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb964113-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187442615521280/vid/avc1/720x900/oLAX06uREas11xmu.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb324566-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb128277-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120175906501345281/vid/avc1/1268x720/IHDX20wOAmEjW-uG.mp4?tag=16"
+ },
+ {
+  "item": 30,
+  "file": "008-emb059127-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876518524370944/vid/avc1/1282x720/mkNkqHvNgYlo_g-N.mp4?tag=29"
+ },
+ {
+  "item": 30,
+  "file": "008-emb383572-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/572x360/nEbA27lIh0_n1pTO.mp4?tag=29"
+ },
+ {
+  "item": 54,
+  "file": "054q-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2124158714793857025/vid/avc1/640x360/QNG10L8ZJYttqw3F.mp4?tag=29"
+ },
+ {
+  "item": 65,
+  "file": "065-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2125142717076529152/vid/avc1/720x1280/rC6e8wClnPT4me8K.mp4?tag=29"
+ },
+ {
+  "item": 65,
+  "file": "065-vid-04.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2125161737364320256/vid/avc1/720x1280/2iNd4PJLhNb_oa5g.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb036047-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876453340782592/vid/avc1/1280x720/rRunWSoJ9NWMckX-.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb923874-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120233931744391168/vid/avc1/1280x720/vyhdkttqbnn_UUR1.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb615271-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187656881516544/vid/avc1/1280x720/IZBkfP1KYv4Uzx2S.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb863601-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120110722365763584/vid/avc1/1030x720/-4OcH9KX1J7G4FPx.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb158459-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119846592782163968/vid/avc1/1280x720/Kk6FLNerzvonRJC4.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb892403-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119882296148811776/vid/avc1/640x360/IFXPEmaKaDF2rHhJ.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb964113-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187442615521280/vid/avc1/720x900/oLAX06uREas11xmu.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb324566-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb622581-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120197953780613120/vid/avc1/720x720/XW84yHlBGTZcH8IK.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb947466-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120131789054156800/vid/avc1/1280x720/E_n4ckNaBdKmxmYU.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb059127-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876518524370944/vid/avc1/1282x720/mkNkqHvNgYlo_g-N.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb245180-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119907107449544704/vid/avc1/720x720/ES5Ojrtu5OV8HhcP.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "016-emb594532-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120339928337031168/vid/avc1/1280x720/gZUjve_3gND7-iHi.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb954137-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120331464747446272/vid/avc1/1152x720/z-daEGgO698QyATz.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb383572-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/572x360/nEbA27lIh0_n1pTO.mp4?tag=29"
+ },
+ {
+  "item": 86,
+  "file": "008-emb128277-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120175906501345281/vid/avc1/1268x720/IHDX20wOAmEjW-uG.mp4?tag=16"
+ },
+ {
+  "item": 3,
+  "file": "003-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2123033752406220801/vid/avc1/720x900/8cwmwtMTeW31Q8b3.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120191814703431680/vid/avc1/1280x720/JSNnDOK29Pr9Hrnz.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-02.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193012584099840/vid/avc1/1280x720/3swb0KKvoYii2Ikr.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-03.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193215932379136/vid/avc1/1280x720/XCHt_P7vM-uiwBAr.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-04.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193428289966080/vid/avc1/1280x720/9PI_lVIM-21-HKUg.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-05.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120193722168016896/vid/avc1/1280x720/yJuMH3zR6l8_2BHX.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-06.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120194190575325184/vid/avc1/1280x720/W7mX59NdSZ4ge8_e.mp4?tag=29"
+ },
+ {
+  "item": 3,
+  "file": "005q-vid-07.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120194493496377344/vid/avc1/1280x720/_7I-R45W5T345ori.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "051-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2124497527693058048/vid/avc1/720x900/Gd81PXRsrJRlyemL.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "005-emb268322-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119862225028452352/vid/avc1/1280x720/7r7y5hn-S0neCXHa.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb463609-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb947466-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120131789054156800/vid/avc1/1280x720/E_n4ckNaBdKmxmYU.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb622581-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120197953780613120/vid/avc1/720x720/XW84yHlBGTZcH8IK.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb954137-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120331464747446272/vid/avc1/1152x720/z-daEGgO698QyATz.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb615271-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187656881516544/vid/avc1/1280x720/IZBkfP1KYv4Uzx2S.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb964113-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120187442615521280/vid/avc1/720x900/oLAX06uREas11xmu.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb324566-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb128277-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120175906501345281/vid/avc1/1268x720/IHDX20wOAmEjW-uG.mp4?tag=16"
+ },
+ {
+  "item": 51,
+  "file": "008-emb059127-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2119876518524370944/vid/avc1/1282x720/mkNkqHvNgYlo_g-N.mp4?tag=29"
+ },
+ {
+  "item": 51,
+  "file": "008-emb383572-video-01.mp4",
+  "kind": "video",
+  "note": "original: https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/572x360/nEbA27lIh0_n1pTO.mp4?tag=29"
+ },
+ {
+  "item": 115,
+  "file": "115-slack-F0CNHBWC7C0.png",
+  "kind": "image",
+  "note": "no original URL recorded in the compendium"
+ }
+]

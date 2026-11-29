@@ -1,0 +1,1341 @@
+[
+ {
+  "repo": "boringmarketer/boring-marketing-skills",
+  "url": "https://github.com/boringmarketer/boring-marketing-skills",
+  "description": "(none)",
+  "commit": "bd5aaedab443",
+  "skill_count": 32,
+  "path": "repos/boringmarketer--boring-marketing-skills",
+  "source_items": []
+ },
+ {
+  "repo": "Illyism/seo-skills",
+  "url": "https://github.com/Illyism/seo-skills",
+  "description": "(none)",
+  "commit": "c9ab4c166a63",
+  "skill_count": 31,
+  "path": "repos/Illyism--seo-skills",
+  "source_items": []
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "commit": "2bf95edb4ebd",
+  "skill_count": 53,
+  "path": "repos/coreyhaines31--marketingskills",
+  "source_items": [
+   10,
+   13
+  ]
+ },
+ {
+  "repo": "superdesigndev/treg",
+  "url": "https://github.com/superdesigndev/treg",
+  "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+  "commit": "6d51c9f1b025",
+  "skill_count": 49,
+  "path": "repos/superdesigndev--treg",
+  "source_items": [
+   11,
+   81
+  ]
+ },
+ {
+  "repo": "graphed-inc/marketing-skills",
+  "url": "https://github.com/graphed-inc/marketing-skills",
+  "description": "Skills, instructions, and templates for your coding agent to do marketing.",
+  "commit": "700188384184",
+  "skill_count": 13,
+  "path": "repos/graphed-inc--marketing-skills",
+  "source_items": [
+   15,
+   46,
+   56
+  ]
+ },
+ {
+  "repo": "TubeLabHQ/youtube-research-skills",
+  "url": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
+  "commit": "a8a674681e52",
+  "skill_count": 17,
+  "path": "repos/TubeLabHQ--youtube-research-skills",
+  "source_items": [
+   25
+  ]
+ },
+ {
+  "repo": "ScrapeCreators/social-media-research-skills",
+  "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+  "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
+  "commit": "64ba7b4dea71",
+  "skill_count": 13,
+  "path": "repos/ScrapeCreators--social-media-research-skills",
+  "source_items": [
+   49
+  ]
+ },
+ {
+  "repo": "agentnativeinc/v2",
+  "url": "https://github.com/agentnativeinc/v2",
+  "description": "Version control for video projects made with coding agents",
+  "commit": "66a323be7a4f",
+  "skill_count": 0,
+  "path": "repos/agentnativeinc--v2",
+  "source_items": [
+   99
+  ]
+ },
+ {
+  "repo": "Forward-Future/scarlet",
+  "url": "https://github.com/Forward-Future/scarlet",
+  "description": "Scarlet is an AI video editor for macOS and Windows.",
+  "commit": "70b660018648",
+  "skill_count": 17,
+  "path": "repos/Forward-Future--scarlet",
+  "source_items": [
+   118
+  ]
+ },
+ {
+  "repo": "academa-labs/manimgx",
+  "url": "https://github.com/academa-labs/manimgx",
+  "description": "The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.",
+  "commit": "1fb4dd7327bf",
+  "skill_count": 1,
+  "path": "repos/academa-labs--manimgx",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "ahujasid/mcp-for-blender",
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+  "commit": "3b8cb5d04740",
+  "skill_count": 0,
+  "path": "repos/ahujasid--mcp-for-blender",
+  "source_items": [
+   3,
+   5,
+   9
+  ]
+ },
+ {
+  "repo": "elvarofficial/teardown",
+  "url": "https://github.com/elvarofficial/teardown",
+  "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
+  "commit": "a91262ac1109",
+  "skill_count": 1,
+  "path": "repos/elvarofficial--teardown",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "greensock/gsap-skills",
+  "url": "https://github.com/greensock/gsap-skills",
+  "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+  "commit": "aed9cfd32777",
+  "skill_count": 8,
+  "path": "repos/greensock--gsap-skills",
+  "source_items": [
+   3,
+   5,
+   8,
+   9,
+   19,
+   26,
+   28,
+   30,
+   51
+  ]
+ },
+ {
+  "repo": "heydamir/unslop",
+  "url": "https://github.com/heydamir/unslop",
+  "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+  "commit": "620163eedb35",
+  "skill_count": 1,
+  "path": "repos/heydamir--unslop",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "commit": "915ea43110c0",
+  "skill_count": 28,
+  "path": "repos/heygen-com--hyperframes",
+  "source_items": [
+   3,
+   5,
+   9
+  ]
+ },
+ {
+  "repo": "kaankiziltug/logo-design-skill",
+  "url": "https://github.com/kaankiziltug/logo-design-skill",
+  "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+  "commit": "e9eaddc07895",
+  "skill_count": 1,
+  "path": "repos/kaankiziltug--logo-design-skill",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "Leonxlnx/taste-skill",
+  "url": "https://github.com/Leonxlnx/taste-skill",
+  "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+  "commit": "952435f63ace",
+  "skill_count": 1,
+  "path": "repos/Leonxlnx--taste-skill",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "url": "https://github.com/mrdoob/three.js",
+  "description": "JavaScript 3D Library.",
+  "commit": "064d0510baa2",
+  "skill_count": 0,
+  "path": "repos/mrdoob--three.js",
+  "source_items": [
+   3,
+   5,
+   26
+  ]
+ },
+ {
+  "repo": "nexu-io/open-design",
+  "url": "https://github.com/nexu-io/open-design",
+  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+  "commit": "556ccc524a80",
+  "skill_count": 0,
+  "path": "repos/nexu-io--open-design",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "patch-gg/pixelfx",
+  "url": "https://github.com/patch-gg/pixelfx",
+  "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+  "commit": "5294518ce7c7",
+  "skill_count": 1,
+  "path": "repos/patch-gg--pixelfx",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "remotion-dev/remotion",
+  "url": "https://github.com/remotion-dev/remotion",
+  "description": "🎥      Make videos programmatically with React.",
+  "commit": "6a07b1707033",
+  "skill_count": 0,
+  "path": "repos/remotion-dev--remotion",
+  "source_items": [
+   3,
+   8,
+   26,
+   28
+  ]
+ },
+ {
+  "repo": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+  "commit": "57373a9901a5",
+  "skill_count": 0,
+  "path": "repos/shinyobjectz--raea",
+  "source_items": [
+   3
+  ]
+ },
+ {
+  "repo": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Public repository for Agent Skills.",
+  "commit": "e4bb5d960d87",
+  "skill_count": 20,
+  "path": "repos/anthropics--skills",
+  "source_items": [
+   5,
+   8,
+   51
+  ]
+ },
+ {
+  "repo": "BabylonJS/Babylon.js",
+  "url": "https://github.com/BabylonJS/Babylon.js",
+  "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
+  "commit": "eaf0cbd38ce0",
+  "skill_count": 0,
+  "path": "repos/BabylonJS--Babylon.js",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "Comfy-Org/ComfyUI",
+  "url": "https://github.com/Comfy-Org/ComfyUI",
+  "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "commit": "026ed501e0ac",
+  "skill_count": 0,
+  "path": "repos/Comfy-Org--ComfyUI",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "ConardLi/garden-skills",
+  "url": "https://github.com/ConardLi/garden-skills",
+  "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+  "commit": "f2d7adeaf53d",
+  "skill_count": 6,
+  "path": "repos/ConardLi--garden-skills",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "FFmpeg/FFmpeg",
+  "url": "https://github.com/FFmpeg/FFmpeg",
+  "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git.",
+  "commit": "bfce5ca571a7",
+  "skill_count": 0,
+  "path": "repos/FFmpeg--FFmpeg",
+  "source_items": [
+   5,
+   19
+  ]
+ },
+ {
+  "repo": "godotengine/godot",
+  "url": "https://github.com/godotengine/godot",
+  "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+  "commit": "7c97c297793c",
+  "skill_count": 0,
+  "path": "repos/godotengine--godot",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "krillinai/OpenCreator",
+  "url": "https://github.com/krillinai/OpenCreator",
+  "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+  "commit": "d4b882d0c026",
+  "skill_count": 15,
+  "path": "repos/krillinai--OpenCreator",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "nexu-io/openmotion",
+  "url": "https://github.com/nexu-io/openmotion",
+  "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
+  "commit": "05a28737dc8e",
+  "skill_count": 0,
+  "path": "repos/nexu-io--openmotion",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "commit": "89dd7ea1627f",
+  "skill_count": 23,
+  "path": "repos/pbakaus--impeccable",
+  "source_items": [
+   5,
+   51
+  ]
+ },
+ {
+  "repo": "remotion-dev/skills",
+  "url": "https://github.com/remotion-dev/skills",
+  "description": "Agent Skills.",
+  "commit": "a3f4098a2afd",
+  "skill_count": 14,
+  "path": "repos/remotion-dev--skills",
+  "source_items": [
+   5,
+   9
+  ]
+ },
+ {
+  "repo": "Vincentwei1021/video-shotcraft",
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+  "commit": "28c4648da7ad",
+  "skill_count": 1,
+  "path": "repos/Vincentwei1021--video-shotcraft",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "wheresryan22/anatomy",
+  "url": "https://github.com/wheresryan22/anatomy",
+  "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+  "commit": "1482e8469b0a",
+  "skill_count": 1,
+  "path": "repos/wheresryan22--anatomy",
+  "source_items": [
+   5
+  ]
+ },
+ {
+  "repo": "21st-dev/magic-mcp",
+  "url": "https://github.com/21st-dev/magic-mcp",
+  "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own — right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
+  "commit": "6b5299e8a83c",
+  "skill_count": 1,
+  "path": "repos/21st-dev--magic-mcp",
+  "source_items": [
+   8
+  ]
+ },
+ {
+  "repo": "Breakthrough/PySceneDetect",
+  "url": "https://github.com/Breakthrough/PySceneDetect",
+  "description": ":movie_camera: Python and OpenCV-based scene cut/transition detection program & library.",
+  "commit": "e4cbc3a6dfcb",
+  "skill_count": 0,
+  "path": "repos/Breakthrough--PySceneDetect",
+  "source_items": [
+   8
+  ]
+ },
+ {
+  "repo": "browser-use/video-use",
+  "url": "https://github.com/browser-use/video-use",
+  "description": "Edit videos with coding agents.",
+  "commit": "43cfc5668335",
+  "skill_count": 2,
+  "path": "repos/browser-use--video-use",
+  "source_items": [
+   8
+  ]
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "url": "https://github.com/excalidraw/excalidraw",
+  "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+  "commit": "a0d99e7191a5",
+  "skill_count": 0,
+  "path": "repos/excalidraw--excalidraw",
+  "source_items": [
+   8,
+   28,
+   51
+  ]
+ },
+ {
+  "repo": "GLips/Figma-Context-MCP",
+  "url": "https://github.com/GLips/Figma-Context-MCP",
+  "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+  "commit": "c083d65c7e00",
+  "skill_count": 0,
+  "path": "repos/GLips--Figma-Context-MCP",
+  "source_items": [
+   8,
+   51
+  ]
+ },
+ {
+  "repo": "google-labs-code/design.md",
+  "url": "https://github.com/google-labs-code/design.md",
+  "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+  "commit": "db977b3c1d1f",
+  "skill_count": 4,
+  "path": "repos/google-labs-code--design.md",
+  "source_items": [
+   8,
+   51
+  ]
+ },
+ {
+  "repo": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "commit": "93bfff7ba3f6",
+  "skill_count": 16,
+  "path": "repos/google-labs-code--stitch-skills",
+  "source_items": [
+   8,
+   51
+  ]
+ },
+ {
+  "repo": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "description": "An open source design system that's fully customizable and agent ready",
+  "commit": "761e8d686bde",
+  "skill_count": 1,
+  "path": "repos/meta--astryx",
+  "source_items": [
+   8,
+   51
+  ]
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "commit": "968fb3156775",
+  "skill_count": 13,
+  "path": "repos/nextlevelbuilder--ui-ux-pro-max-skill",
+  "source_items": [
+   8,
+   51
+  ]
+ },
+ {
+  "repo": "penpot/penpot",
+  "url": "https://github.com/penpot/penpot",
+  "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+  "commit": "1cbb532eff32",
+  "skill_count": 0,
+  "path": "repos/penpot--penpot",
+  "source_items": [
+   8,
+   28
+  ]
+ },
+ {
+  "repo": "samuelgursky/davinci-resolve-mcp",
+  "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "description": "MCP server integration for DaVinci Resolve Studio.",
+  "commit": "98e7bcc1695a",
+  "skill_count": 29,
+  "path": "repos/samuelgursky--davinci-resolve-mcp",
+  "source_items": [
+   8,
+   9
+  ]
+ },
+ {
+  "repo": "tldraw/tldraw",
+  "url": "https://github.com/tldraw/tldraw",
+  "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+  "commit": "98c344ce90e4",
+  "skill_count": 0,
+  "path": "repos/tldraw--tldraw",
+  "source_items": [
+   8,
+   28,
+   51
+  ]
+ },
+ {
+  "repo": "vercel-labs/agent-browser",
+  "url": "https://github.com/vercel-labs/agent-browser",
+  "description": "Browser automation CLI for AI agents.",
+  "commit": "3f43a2affd99",
+  "skill_count": 0,
+  "path": "repos/vercel-labs--agent-browser",
+  "source_items": [
+   8
+  ]
+ },
+ {
+  "repo": "WyattBlue/auto-editor",
+  "url": "https://github.com/WyattBlue/auto-editor",
+  "description": "Effort free video editing!",
+  "commit": "a05be7446cb7",
+  "skill_count": 5,
+  "path": "repos/WyattBlue--auto-editor",
+  "source_items": [
+   8,
+   9
+  ]
+ },
+ {
+  "repo": "Zulko/moviepy",
+  "url": "https://github.com/Zulko/moviepy",
+  "description": "Video editing with Python.",
+  "commit": "211e4b15f6ce",
+  "skill_count": 0,
+  "path": "repos/Zulko--moviepy",
+  "source_items": [
+   8
+  ]
+ },
+ {
+  "repo": "angrypenguinpng/blender-claymation-skill",
+  "url": "https://github.com/angrypenguinpng/blender-claymation-skill",
+  "description": "Claude skill: stop-motion claymation films in Blender from a single prompt",
+  "commit": "0be7cc00f7c5",
+  "skill_count": 1,
+  "path": "repos/angrypenguinpng--blender-claymation-skill",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "danielgatis/rembg",
+  "url": "https://github.com/danielgatis/rembg",
+  "description": "Rembg is a tool to remove images background.",
+  "commit": "61fca30e68a3",
+  "skill_count": 0,
+  "path": "repos/danielgatis--rembg",
+  "source_items": [
+   9,
+   19,
+   51
+  ]
+ },
+ {
+  "repo": "facebookresearch/demucs",
+  "url": "https://github.com/facebookresearch/demucs",
+  "description": "Code for the paper Hybrid Spectrogram and Waveform Source Separation",
+  "commit": "e976d93ecc38",
+  "skill_count": 0,
+  "path": "repos/facebookresearch--demucs",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "JohnHeibel/ClaudeAnimationBase",
+  "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+  "description": "A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model",
+  "commit": "0ac8bf2b3194",
+  "skill_count": 0,
+  "path": "repos/JohnHeibel--ClaudeAnimationBase",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "lemomo-ai/lemo-opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+  "commit": "439b98af08b0",
+  "skill_count": 2,
+  "path": "repos/lemomo-ai--lemo-opuscar",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "Leonxlnx/earshot",
+  "url": "https://github.com/Leonxlnx/earshot",
+  "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
+  "commit": "7a7f7c5c70d4",
+  "skill_count": 2,
+  "path": "repos/Leonxlnx--earshot",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "LottieFiles/motion-design-skill",
+  "url": "https://github.com/LottieFiles/motion-design-skill",
+  "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+  "commit": "d77a9fc8cb37",
+  "skill_count": 1,
+  "path": "repos/LottieFiles--motion-design-skill",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "mifi/lossless-cut",
+  "url": "https://github.com/mifi/lossless-cut",
+  "description": "The swiss army knife of lossless video/audio editing",
+  "commit": "a30b05393768",
+  "skill_count": 0,
+  "path": "repos/mifi--lossless-cut",
+  "source_items": [
+   9,
+   19
+  ]
+ },
+ {
+  "repo": "openai/whisper",
+  "url": "https://github.com/openai/whisper",
+  "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "commit": "86098128c0b4",
+  "skill_count": 0,
+  "path": "repos/openai--whisper",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "OpenCut-app/OpenCut",
+  "url": "https://github.com/OpenCut-app/OpenCut",
+  "description": "The open-source CapCut alternative.",
+  "commit": "e66801077856",
+  "skill_count": 0,
+  "path": "repos/OpenCut-app--OpenCut",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "resemble-ai/chatterbox",
+  "url": "https://github.com/resemble-ai/chatterbox",
+  "description": "SoTA open-source TTS.",
+  "commit": "ab55923c2775",
+  "skill_count": 0,
+  "path": "repos/resemble-ai--chatterbox",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "Rikorose/DeepFilterNet",
+  "url": "https://github.com/Rikorose/DeepFilterNet",
+  "description": "Noise supression using deep filtering.",
+  "commit": "7b14b895fe7f",
+  "skill_count": 0,
+  "path": "repos/Rikorose--DeepFilterNet",
+  "source_items": [
+   9,
+   19
+  ]
+ },
+ {
+  "repo": "SYSTRAN/faster-whisper",
+  "url": "https://github.com/SYSTRAN/faster-whisper",
+  "description": "Faster Whisper transcription with CTranslate2.",
+  "commit": "6cb639e70786",
+  "skill_count": 0,
+  "path": "repos/SYSTRAN--faster-whisper",
+  "source_items": [
+   9,
+   19
+  ]
+ },
+ {
+  "repo": "tuzhechen2005/opus-video-skills",
+  "url": "https://github.com/tuzhechen2005/opus-video-skills",
+  "description": "Video-making skills for Claude Opus 5.5 in Claude Code — every frame and note generated in code, one skill per style: hand-painted animation, kinetic-typography reels | 用 Claude Opus 5.5 以代码制作视频的技能合集",
+  "commit": "dafed5bd55eb",
+  "skill_count": 2,
+  "path": "repos/tuzhechen2005--opus-video-skills",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "xinntao/Real-ESRGAN",
+  "url": "https://github.com/xinntao/Real-ESRGAN",
+  "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
+  "commit": "a4abfb2979a7",
+  "skill_count": 0,
+  "path": "repos/xinntao--Real-ESRGAN",
+  "source_items": [
+   9,
+   19
+  ]
+ },
+ {
+  "repo": "yt-dlp/yt-dlp",
+  "url": "https://github.com/yt-dlp/yt-dlp",
+  "description": "A feature-rich command-line audio/video downloader",
+  "commit": "da452a569fb3",
+  "skill_count": 0,
+  "path": "repos/yt-dlp--yt-dlp",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "zhuyansen/awesome-claude-video-skills",
+  "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+  "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
+  "commit": "f60a4a00868f",
+  "skill_count": 0,
+  "path": "repos/zhuyansen--awesome-claude-video-skills",
+  "source_items": [
+   9
+  ]
+ },
+ {
+  "repo": "activepieces/activepieces",
+  "url": "https://github.com/activepieces/activepieces",
+  "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+  "commit": "f3643c70b351",
+  "skill_count": 0,
+  "path": "repos/activepieces--activepieces",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "All-Hands-AI/OpenHands",
+  "url": "https://github.com/All-Hands-AI/OpenHands",
+  "description": "🙌 OpenHands: AI-Driven Development.",
+  "commit": "89a4d5b16a3a",
+  "skill_count": 0,
+  "path": "repos/All-Hands-AI--OpenHands",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "block/goose",
+  "url": "https://github.com/block/goose",
+  "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM - aaif-goose/goose",
+  "commit": "c546eaa1cd02",
+  "skill_count": 0,
+  "path": "repos/block--goose",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "ComposioHQ/composio",
+  "url": "https://github.com/ComposioHQ/composio",
+  "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
+  "commit": "79d5d1bf7688",
+  "skill_count": 0,
+  "path": "repos/ComposioHQ--composio",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "crewAIInc/crewAI",
+  "url": "https://github.com/crewAIInc/crewAI",
+  "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+  "commit": "a66cefdb004d",
+  "skill_count": 0,
+  "path": "repos/crewAIInc--crewAI",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "FlowiseAI/Flowise",
+  "url": "https://github.com/FlowiseAI/Flowise",
+  "description": "Build AI Agents, Visually.",
+  "commit": "9291856d1ea4",
+  "skill_count": 0,
+  "path": "repos/FlowiseAI--Flowise",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "langchain-ai/langgraph",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "description": "Build resilient agents.",
+  "commit": "3e3dbd42c532",
+  "skill_count": 0,
+  "path": "repos/langchain-ai--langgraph",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "langgenius/dify",
+  "url": "https://github.com/langgenius/dify",
+  "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+  "commit": "3358a6858e12",
+  "skill_count": 0,
+  "path": "repos/langgenius--dify",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "modelcontextprotocol/servers",
+  "url": "https://github.com/modelcontextprotocol/servers",
+  "description": "Model Context Protocol Reference Servers.",
+  "commit": "b502fd9fc711",
+  "skill_count": 0,
+  "path": "repos/modelcontextprotocol--servers",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "triggerdotdev/trigger.dev",
+  "url": "https://github.com/triggerdotdev/trigger.dev",
+  "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+  "commit": "5f330eee8223",
+  "skill_count": 0,
+  "path": "repos/triggerdotdev--trigger.dev",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "windmill-labs/windmill",
+  "url": "https://github.com/windmill-labs/windmill",
+  "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+  "commit": "76ac275686d3",
+  "skill_count": 0,
+  "path": "repos/windmill-labs--windmill",
+  "source_items": [
+   16
+  ]
+ },
+ {
+  "repo": "adefossez/demucs",
+  "url": "https://github.com/adefossez/demucs",
+  "description": "Code for the paper Hybrid Spectrogram and Waveform Source Separation",
+  "commit": "829d21890023",
+  "skill_count": 0,
+  "path": "repos/adefossez--demucs",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "bytedance/LatentSync",
+  "url": "https://github.com/bytedance/LatentSync",
+  "description": "Taming Stable Diffusion for Lip Sync!",
+  "commit": "a229c3948406",
+  "skill_count": 0,
+  "path": "repos/bytedance--LatentSync",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "facebookresearch/sam2",
+  "url": "https://github.com/facebookresearch/sam2",
+  "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+  "commit": "2b90b9f5ceec",
+  "skill_count": 0,
+  "path": "repos/facebookresearch--sam2",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "m-bain/whisperX",
+  "url": "https://github.com/m-bain/whisperX",
+  "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+  "commit": "8d8e43bf3698",
+  "skill_count": 0,
+  "path": "repos/m-bain--whisperX",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "modelscope/FunClip",
+  "url": "https://github.com/modelscope/FunClip",
+  "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+  "commit": "cdcb53fe3d4b",
+  "skill_count": 0,
+  "path": "repos/modelscope--FunClip",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "PeterL1n/RobustVideoMatting",
+  "url": "https://github.com/PeterL1n/RobustVideoMatting",
+  "description": "Robust Video Matting in PyTorch, TensorFlow, TensorFlow.js, ONNX, CoreML!",
+  "commit": "53d74c682673",
+  "skill_count": 0,
+  "path": "repos/PeterL1n--RobustVideoMatting",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "sczhou/ProPainter",
+  "url": "https://github.com/sczhou/ProPainter",
+  "description": "[ICCV 2023] ProPainter: Improving Propagation and Transformer for Video Inpainting",
+  "commit": "326782529a63",
+  "skill_count": 0,
+  "path": "repos/sczhou--ProPainter",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "tmoroney/auto-subs",
+  "url": "https://github.com/tmoroney/auto-subs",
+  "description": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
+  "commit": "be8861ca95f6",
+  "skill_count": 3,
+  "path": "repos/tmoroney--auto-subs",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "YaoFANGUK/video-subtitle-remover",
+  "url": "https://github.com/YaoFANGUK/video-subtitle-remover",
+  "description": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
+  "commit": "e109b9ddc1d0",
+  "skill_count": 0,
+  "path": "repos/YaoFANGUK--video-subtitle-remover",
+  "source_items": [
+   19
+  ]
+ },
+ {
+  "repo": "FlashML-org/FreeVideo",
+  "url": "https://github.com/FlashML-org/FreeVideo",
+  "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+  "commit": "7bf9ba59c9bc",
+  "skill_count": 0,
+  "path": "repos/FlashML-org--FreeVideo",
+  "source_items": [
+   23
+  ]
+ },
+ {
+  "repo": "ahujasid/blender-mcp",
+  "url": "https://github.com/ahujasid/blender-mcp",
+  "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. - ahujasid/mcp-for-blender",
+  "commit": "3b8cb5d04740",
+  "skill_count": 0,
+  "path": "repos/ahujasid--blender-mcp",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "ManimCommunity/manim",
+  "url": "https://github.com/ManimCommunity/manim",
+  "description": "A community-maintained Python framework for creating mathematical animations.  - GitHub - ManimCommunity/manim: A community-maintained Python framework for creating mathematical animations.",
+  "commit": "8c258a0082dc",
+  "skill_count": 0,
+  "path": "repos/ManimCommunity--manim",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "microsoft/TRELLIS",
+  "url": "https://github.com/microsoft/TRELLIS",
+  "description": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight).",
+  "commit": "193e0502b5cb",
+  "skill_count": 0,
+  "path": "repos/microsoft--TRELLIS",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "motion-canvas/motion-canvas",
+  "url": "https://github.com/motion-canvas/motion-canvas",
+  "description": "Visualize Your Ideas With Code.",
+  "commit": "7b91435c301d",
+  "skill_count": 0,
+  "path": "repos/motion-canvas--motion-canvas",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "pmndrs/react-three-fiber",
+  "url": "https://github.com/pmndrs/react-three-fiber",
+  "description": "🇨🇭 A React renderer for Three.js.",
+  "commit": "d74622ea8ed7",
+  "skill_count": 0,
+  "path": "repos/pmndrs--react-three-fiber",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "Tencent-Hunyuan/Hunyuan3D-2",
+  "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+  "description": "High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models.",
+  "commit": "f8db63096c82",
+  "skill_count": 0,
+  "path": "repos/Tencent-Hunyuan--Hunyuan3D-2",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "theatre-js/theatre",
+  "url": "https://github.com/theatre-js/theatre",
+  "description": "Motion design editor for the web.",
+  "commit": "6ea82b938ea4",
+  "skill_count": 0,
+  "path": "repos/theatre-js--theatre",
+  "source_items": [
+   26
+  ]
+ },
+ {
+  "repo": "ajeetdsouza/zoxide",
+  "url": "https://github.com/ajeetdsouza/zoxide",
+  "description": "A smarter cd command. Supports all major shells.",
+  "commit": "f88222424f4b",
+  "skill_count": 0,
+  "path": "repos/ajeetdsouza--zoxide",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "aristocratic/btop",
+  "url": "https://github.com/aristocratos/btop",
+  "description": "A monitor of resources.",
+  "commit": "dff655f59e11",
+  "skill_count": 0,
+  "path": "repos/aristocratic--btop",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "atuinsh/atuin",
+  "url": "https://github.com/atuinsh/atuin",
+  "description": "✨ Making your shell magical.",
+  "commit": "532e3d46e514",
+  "skill_count": 0,
+  "path": "repos/atuinsh--atuin",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "BurntSushi/ripgrep",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+  "commit": "3e85c6c148fd",
+  "skill_count": 0,
+  "path": "repos/BurntSushi--ripgrep",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "dandavison/delta",
+  "url": "https://github.com/dandavison/delta",
+  "description": "A syntax-highlighting interface for git, diff, blame, and grep/ripgrep",
+  "commit": "f847f244a88e",
+  "skill_count": 0,
+  "path": "repos/dandavison--delta",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "darktable-org/darktable",
+  "url": "https://github.com/darktable-org/darktable",
+  "description": "darktable is an open source photography workflow application and raw developer",
+  "commit": "974510a7fa71",
+  "skill_count": 0,
+  "path": "repos/darktable-org--darktable",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "eza-community/eza",
+  "url": "https://github.com/eza-community/eza",
+  "description": "A modern alternative to ls.",
+  "commit": "471bfbc7b03c",
+  "skill_count": 0,
+  "path": "repos/eza-community--eza",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "GraphiteEditor/Graphite",
+  "url": "https://github.com/GraphiteEditor/Graphite",
+  "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+  "commit": "d8b9f67adb89",
+  "skill_count": 0,
+  "path": "repos/GraphiteEditor--Graphite",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "jesseduffield/lazygit",
+  "url": "https://github.com/jesseduffield/lazygit",
+  "description": "simple terminal UI for git commands.",
+  "commit": "af952a453229",
+  "skill_count": 0,
+  "path": "repos/jesseduffield--lazygit",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "jgraph/drawio",
+  "url": "https://github.com/jgraph/drawio",
+  "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
+  "commit": "44dc33fb1ec6",
+  "skill_count": 0,
+  "path": "repos/jgraph--drawio",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "junegunn/fzf",
+  "url": "https://github.com/junegunn/fzf",
+  "description": ":cherry_blossom: A command-line fuzzy finder.",
+  "commit": "ed173e71e44b",
+  "skill_count": 0,
+  "path": "repos/junegunn--fzf",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "lucide-icons/lucide",
+  "url": "https://github.com/lucide-icons/lucide",
+  "description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.  - GitHub - lucide-icons/lucide: Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.",
+  "commit": "44bfe3f3ba0e",
+  "skill_count": 0,
+  "path": "repos/lucide-icons--lucide",
+  "source_items": [
+   28,
+   51
+  ]
+ },
+ {
+  "repo": "sharkdp/bat",
+  "url": "https://github.com/sharkdp/bat",
+  "description": "A cat(1) clone with wings.",
+  "commit": "c758b4dd06e5",
+  "skill_count": 0,
+  "path": "repos/sharkdp--bat",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "starship/starship",
+  "url": "https://github.com/starship/starship",
+  "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
+  "commit": "95edb5ee7953",
+  "skill_count": 0,
+  "path": "repos/starship--starship",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "sxyazi/yazi",
+  "url": "https://github.com/sxyazi/yazi",
+  "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+  "commit": "af6850648e34",
+  "skill_count": 0,
+  "path": "repos/sxyazi--yazi",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "upscayl/upscayl",
+  "url": "https://github.com/upscayl/upscayl",
+  "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+  "commit": "a00d55fee90e",
+  "skill_count": 0,
+  "path": "repos/upscayl--upscayl",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "zellij-org/zellij",
+  "url": "https://github.com/zellij-org/zellij",
+  "description": "A terminal workspace with batteries included.",
+  "commit": "29fbeb1cf6c4",
+  "skill_count": 0,
+  "path": "repos/zellij-org--zellij",
+  "source_items": [
+   28
+  ]
+ },
+ {
+  "repo": "adobe/leonardo",
+  "url": "https://github.com/adobe/leonardo",
+  "description": "Generate colors based on a desired contrast ratio.",
+  "commit": "eb6481da40df",
+  "skill_count": 1,
+  "path": "repos/adobe--leonardo",
+  "source_items": [
+   51
+  ]
+ },
+ {
+  "repo": "magicuidesign/magicui",
+  "url": "https://github.com/magicuidesign/magicui",
+  "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+  "commit": "1278d872938a",
+  "skill_count": 1,
+  "path": "repos/magicuidesign--magicui",
+  "source_items": [
+   51
+  ]
+ },
+ {
+  "repo": "Nutlope/hallmark",
+  "url": "https://github.com/Nutlope/hallmark",
+  "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+  "commit": "04977e15f3df",
+  "skill_count": 1,
+  "path": "repos/Nutlope--hallmark",
+  "source_items": [
+   51
+  ]
+ },
+ {
+  "repo": "PavelDoGreat/WebGL-Fluid-Simulation",
+  "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+  "description": "Play with fluids in your browser (works even on mobile)",
+  "commit": "a2d292931f19",
+  "skill_count": 0,
+  "path": "repos/PavelDoGreat--WebGL-Fluid-Simulation",
+  "source_items": [
+   51
+  ]
+ },
+ {
+  "repo": "rough-stuff/rough",
+  "url": "https://github.com/rough-stuff/rough",
+  "description": "Create graphics with a hand-drawn, sketchy, appearance",
+  "commit": "56a2762171b1",
+  "skill_count": 0,
+  "path": "repos/rough-stuff--rough",
+  "source_items": [
+   51
+  ]
+ },
+ {
+  "repo": "shadcn-ui/ui",
+  "url": "https://github.com/shadcn-ui/ui",
+  "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+  "commit": "0e5b2e621a9e",
+  "skill_count": 0,
+  "path": "repos/shadcn-ui--ui",
+  "source_items": [
+   51
+  ]
+ },
+ {
+  "repo": "tailwindlabs/tailwindcss",
+  "url": "https://github.com/tailwindlabs/tailwindcss",
+  "description": "A utility-first CSS framework for rapid UI development.",
+  "commit": "f95406ebb8d9",
+  "skill_count": 0,
+  "path": "repos/tailwindlabs--tailwindcss",
+  "source_items": [
+   51
+  ]
+ }
+]
