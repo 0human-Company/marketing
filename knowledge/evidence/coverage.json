@@ -11784,10 +11784,11 @@
       "name": "scribiz",
       "sha256": "3210c710ed22176f0a8cc4670315da4b111e12b1b069a80e858c007208a69fcd",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "creative-production",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/content/scribiz/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-seo-blog-images",
@@ -11810,10 +11811,11 @@
       "name": "unslop-seo",
       "sha256": "a27b40e3157bd6430cdf102562adc6d57e70f8a9142b65a0e707431c076acf7b",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "voice-editorial",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/content/unslop-seo/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-youtube-seo",
@@ -11823,10 +11825,11 @@
       "name": "youtube-seo",
       "sha256": "4e44fc83dee6748369212cc41c2cec7dfe97d840b36162c076dec19d9458e47a",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "organic-content",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/content/youtube-seo/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-blitz-copy",
@@ -11892,10 +11895,11 @@
       "name": "parasite-and-pr",
       "sha256": "e30264d25234f5ee57f6967680d9a9cc9b0b420c0c5b5ac89ee3cb4be6801b27",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "earned-distribution",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/marketing/parasite-and-pr/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-ahrefs-research",
@@ -11905,10 +11909,11 @@
       "name": "ahrefs-research",
       "sha256": "d23001ee46001c572ba28ccd6e85038d28ffd46b9224895635084856b8e8bbbe",
       "state": "mapped",
-      "topic": "research-evidence",
+      "topic": "search-demand",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/ahrefs-research/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-ai-seo-report",
@@ -11931,10 +11936,11 @@
       "name": "aiseotracker",
       "sha256": "80e1c9d6552c3b56d380444e5a38c84c036debffdeb6ac07ffe993d41cb0da26",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "ai-discovery",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/aiseotracker/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-awesome-tools",
@@ -11957,10 +11963,11 @@
       "name": "blitz-seo",
       "sha256": "37648fb1a7e9416e5f179331fe12cf34f79f8b23e0088d46ec72b2a2e91c93d6",
       "state": "mapped",
-      "topic": "voice-editorial",
+      "topic": "search-demand",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/blitz-seo/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-block-ai-scrapers",
@@ -11985,10 +11992,11 @@
       "name": "blog-refresher",
       "sha256": "a251bd87509ab50ab83d36f281048e2c0556d6a31103bc5be2a358b207a9ab3b",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "content-lifecycle",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/blog-refresher/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-content-coverage",
@@ -11998,10 +12006,11 @@
       "name": "content-coverage",
       "sha256": "52c8914632cee9388d8ffb5862f8d35897fa82fa3e072024eabe295204b5421a",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "content-lifecycle",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/content-coverage/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-dataforseo-serp",
@@ -12065,10 +12074,11 @@
       "name": "internal-linking",
       "sha256": "e1ca8bcb74af458e87e904732746180c0e8ecadd0bf74f658168ff76de803099",
       "state": "mapped",
-      "topic": "earned-distribution",
+      "topic": "technical-search",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/internal-linking/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-linkdr",
@@ -12106,10 +12116,11 @@
       "name": "proof-kb",
       "sha256": "8a6981c7a524aadf9005ae646bd86a3cfc37565c9536600bc7f48958a517a3f0",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "content-lifecycle",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/proof-kb/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-reddit-serp",
@@ -12145,10 +12156,11 @@
       "name": "seo-roast",
       "sha256": "9c7ed4d24b314e693a8ac9d4067971476927d354eb4aceed41e5220a0da6e628",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "technical-search",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/seo-roast/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-seo-title-optimization",
@@ -12158,10 +12170,11 @@
       "name": "seo-title-optimization",
       "sha256": "c50bb7d1c675c4dc7c374cb6b935c2b851c760334b163f9fe44d6b70c3032be7",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "content-lifecycle",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/seo-title-optimization/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-Illyism-vs-and-alternatives",
@@ -12171,10 +12184,11 @@
       "name": "vs-and-alternatives",
       "sha256": "0f5fe1d10b7598dc6d505604977858bae57cddab497de1bcf7fbb75f8b56e278",
       "state": "mapped",
-      "topic": "planning-learning",
+      "topic": "content-lifecycle",
       "selected_sources": [],
       "url": "https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/vs-and-alternatives/SKILL.md",
-      "limit": "Name/path mapped for discovery only; not claimed semantically read."
+      "limit": "Name/path mapped for discovery only; not claimed semantically read.",
+      "routing_note": "Primary topic checked against the pinned skill description; discovery routing only, not expanded synthesis."
     },
     {
       "id": "named-boringmarketer-ads-incrementality-check",
