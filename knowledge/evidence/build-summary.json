@@ -7,7 +7,6 @@
   "source_selections": 39,
   "archive_originals": 1174,
   "mapping": "implementation mapping from actual Astra final; prior direct mapping unrecovered",
-  "no_model_invocation": true,
   "full_source_batch_totals": {
     "eligible_files": 1170,
     "unique_text_files": 1170,
@@ -16,5 +15,6 @@
     "segments": 1175,
     "planned_batches": 120,
     "wrapper_aliases": 629
-  }
+  },
+  "no_gemini_invocation": true
 }
