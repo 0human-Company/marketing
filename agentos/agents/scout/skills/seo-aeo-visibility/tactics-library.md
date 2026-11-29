@@ -1,0 +1,69 @@
+# Tactic operations: 024 / 040
+
+Read when choosing a lower-frequency tactic or testing completeness. This is a coherent operational index of **all 35 source tactic families**, not 232 copied bullets. Borja's S/A/B/C/D are the author's prioritization, not universal efficacy. Item 040 re-shares the same S–D article as 024: one inventory, not independent evidence. “232 tactics / 170,000 mentions” is a promotional claim, not our verified outcome. Each row translates a family into an input → action → artifact; main's demand, existing-page and AI-source diagnosis chooses which row applies.
+
+Public work below is preparation only unless the task separately authorizes that action. No mass links/posts, review manipulation or mandatory Distribb/other vendor. Scout researches; Rally drafts; Patch handles technical/tools; owner controls external activity; Sentinel prioritizes. Log source URL/date, evidence, owner, status and measured outcome for selected rows.
+
+## S — buyer intent, owned answers and information gain
+
+| Family | Input | Action | Output / completion check |
+| --- | --- | --- | --- |
+| Customer keywords | Sales/support phrases, GSC buying queries, autocomplete, target buyer/use case | Group same buying decision, inspect live SERP format and existing URL; rank fit before volume | Query/intent/source/time/format/current-URL/action table and one NOW pick |
+| Buyer pages | Approved pricing/limits, trial/discount terms, features/integrations, alternatives and switching steps | Choose the missing buyer task: budget, comparison, alternative, trial, discount, demo or migration. Answer actual terms and add relevant next step | Evidence-backed pricing/comparison/alternative/trial/feature/migration brief; each promise verified |
+| Topical hub | Product page, related buyer questions and existing answer inventory | Anchor coverage to a commercial task; broad guide links to useful detailed answers/product and adjacent next problem. Reuse answers rather than duplicate | Hub map: question→existing/new URL→product relevance→contextual links; no orphan/duplicate intent |
+| Information gain | Top ten results, useful video transcripts, reviews/forums, approved firsthand records/tests | Identify unanswered problem; interview expert, count complaints or test the same task across products with sample/method recorded | Finding→evidence→calculation/method→limitation ledger; unique answer with adjacent proof, not paraphrased consensus |
+| Refresh/consolidate | Declining clicks, near-page-one relevant pages, seasonal comparison, stale prices/screenshots, overlap | Compare like periods; map missing query answers to current URL; refresh title/answer/proof. Merge only genuine equivalent answers with verified redirect plan | Exact URL/change brief and baseline; duplicate→equivalent destination map for Patch, preserve useful blocks |
+| Useful internal links | Product/guide inventory, orphan URLs, relevant established pages and internal click events | Place descriptive contextual link beside question it answers; connect guide↔detail↔offer; inspect navigation/footer where useful; measure use | Source URL/anchor/destination/reason plus working-link check; CTR with event denominator if available, no quotas |
+
+## A — relevant independent evidence and resources
+
+| Family | Input | Action | Output / completion check |
+| --- | --- | --- | --- |
+| Buyer roundups | Competitor lists and repeatedly AI-cited lists, eligibility, current tested product fact | Open cited section, identify missing buyer need, prepare exact factual proposed addition and proof; recheck stale entries | Publisher/page/date/criterion/missing fact/evidence/draft/status ledger; send only if authorized, placement only if live |
+| Reclaim earned links | Unlinked brand/chart/quote mentions, removed owned pages with real backlinks | Verify attribution/context; draft source-credit correction. Restore useful resource or map old URL only to true equivalent | Mention/existing backlink/source-credit evidence and exact recovery plan; no blanket homepage redirects |
+| Competitor-linked resources | Competitor backlink sample and surrounding linked sentences | Read why publisher cited resource, identify a missing answer this company can substantiate | Publisher/context/gap/new evidence/proposed editorial addition, not “copy competitor links” |
+| Broken/outdated replacements | Dead URL/backlink, accessible archive or independent description, closed-tool guide | Reconstruct intended reader task; confirm own replacement actually satisfies it before a correction draft | Broken source/status/archive/expected task/replacement equivalence evidence and unsent repair request |
+| Original statistics | Buyer question, authorized records/sample and analysis method | Compute checkable findings with denominator/date/limits; use stable research URL, complete finding statements and useful product next step | Research brief: question/sample/method/calculation/result/uncertainty/version; no invented precision |
+| Journalist requests | Real expertise/profile, request topic/deadline, supporting record | Filter competence and time; draft concise direct quote with firsthand example/number and verification link; dedupe requests | Request/deadline/fit/quote/evidence/response-status log; unsupported or late requests HOLD |
+| Missing visual | Text-heavy relevant guide, named confusing section, checked facts | Prepare visual concept and request interest before investing in production; on approval use verified facts and credit/embed instructions | Section/use/storyboard/rights/fact sources; finished asset only after production authority, publication verified |
+| Missing demo video | Relevant guide without demonstration, exact task/product access | Propose one section demo; after author interest and authorized production record actual steps, retain source-credit wording | Task/script/proof/consent/demo URL/credit package; no speculative bulk recording |
+| Free calculator/tool | Repeated buyer calculation, units/assumptions and verified formula | Draft smallest tool spec; Patch tests normal/boundary/unusual inputs, invalid values and results; plan stable page and relevant guide fit | Formula + input/output test cases + expected results + limits + permanent URL proposal; building not implied by research |
+| Editorial link partnerships | Relevant network, useful resources and surrounding topic | Assess genuine reader benefit and editorial independence; reject ranking-manipulation exchange. Draft optional useful reference, not required reciprocal placement | Source/destination/context/reader-value/policy/status ledger; no quotas, paid guarantee or automated swaps |
+
+## B — reusable useful formats, channels and accessibility
+
+| Family | Input | Action | Output / completion check |
+| --- | --- | --- | --- |
+| Programmatic pages | Buyer-need × category combinations, verified fact table and existing intents | Merge same-answer variants; require unique per-page facts; review small draft batch before scale; match offer and internal links | Fact-source table, template, sample URLs, duplicate/proof/CTA QA; HOLD unsupported combinations |
+| Third-party publishing (“parasite SEO” in source) | Query SERP with platform results, platform policy/audience and original answer | Choose suitable surface; draft complete native answer with clear topic, direct opening and relevant next step. Do not rent authority or spam | Platform/query evidence, adapted draft, permitted link/credit plan; publication only after authority |
+| AI recommendation gaps | Real questions, frozen independent engine captures, brands and sources separately | Find competitor wins; open repeated sources; diagnose owned-answer versus coverage/access gap; choose page repair or factual source addition | Prompt/source-gap ledger, one intervention hypothesis, repeat same audit after changes |
+| YouTube buyer answers | SERP video demand, specific product question and real working demo | Draft task-specific title, demonstrable steps, captions/chapters, description answers and matching embed location | Video brief/script/proof/chapters/caption plan; verify actual demo and rights before authorized recording/post |
+| Local discovery | Genuine service category/area, consistent business/contact data, job proof and booking route | Review profile→matching service page, contact/booking details, real photos/current offers; prepare honest post-job review ask and factual replies | Profile-field/URL mismatch report, proof-backed proposed edits and review workflow; privacy/approval before public action |
+| Author/business identity | Real author, relevant experience, firsthand tests, company facts | Plan byline→experience page, factual About page, consistent identity and visible evidence | Claim/source/date map and exact page changes; no invented credentials or “expert” veneer |
+| Important-page access | Priority URL, raw/rendered HTML, GSC inspection, robots/canonical/sitemap/nav evidence | Diagnose unintended noindex/block, crawlable links, rendering and preferred URL with Patch; distinguish access/index/rank | Reproducible URL-specific defect and minimal repair/recheck; never blanket bot-policy changes |
+
+## C — timely/secondary distribution and repeatable operations
+
+| Family | Input | Action | Output / completion check |
+| --- | --- | --- | --- |
+| Timely topics | Country/category Trends history, original news announcement, buyer relevance | Distinguish seasonal rise vs short spike; verify original change; draft expert interpretation only where buyer need fits | Trend/date/primary-source/fit evidence + answer brief; outreach remains unsent |
+| Vendor customer story | Tools genuinely used, attributable workflow/result and permissions | Identify vendor's relevant case-study editor; document actual use and evidence, not invented uplift | Workflow/baseline/result/attribution/approval brief and unsent customer-story pitch |
+| Eligible business listings | Legitimate supplier/government/category directories, business eligibility/facts | Check inclusion rules and consistency; prepare accurate fields and permitted website destination | Directory/eligibility/field/source/date ledger; no irrelevant bulk submissions |
+| Real reviews/independent coverage | Eligible G2/Capterra profiles, genuine customers/reviewers and product facts | Correct profile draft; prepare neutral review request; give authorized test access/current limitations; answer relevant community questions helpfully | Profile defects, review/test evidence packet, useful response draft; no fake/incentivized rating manipulation |
+| Research repurposing | Owned original research, audience question and suitable platform | Select YouTube demo, Reddit finding, Quora answer, Medium/Substack article or complementary creator fit; adapt fully to local use | Research→audience→native format→proof→next step matrix; no copy-paste mass syndication |
+| Searchable LinkedIn article | Queries with actual LinkedIn SERP presence, original answer/example | Draft clear topic-first headline/URL check, answer-first lead and appropriate site links | Query/result proof + headline/lead/article/link plan; no assumed ranking or publishing authority |
+| Carousels/short demos | Useful article/demo, specific buyer answers and rights | One answer/slide with descriptive caption/alt; show actual product/result early in short clip; link relevant guide; compare qualified enquiries | Storyboard/captions/alt/CTA plus channel-tagged response metric; repeat only useful formats |
+| Repeatable SEO job | Approved product facts, examples/corrections, read-only data and optional CMS scope | Save site-specific instructions and finished examples; rerun page/citation checks if scheduled by authority; open changed URL, log failure/success | Job/source-time/action/result/resume-key log, updated decision rule; no presumed connector/write/scheduling rights |
+| Customer outcome tracking | Baseline, page changes, landing events, tagged distribution, local calls/bookings | Preserve cohort/event/window; connect page→CTA→qualified outcome where attribution supports; separate search, AI, survey, native and referral data | Numerator/denominator/source/time table plus confounders; do not call impressions customers |
+
+## D — previews, valid facts and user friction
+
+| Family | Input | Action | Output / completion check |
+| --- | --- | --- | --- |
+| Search/share preview | Query intent, page title/H1, description, share image/title and actual rendered preview | Make promise specific and consistent; preview useful social card and accessible image | Before/after proposed metadata with source/preview check; engine may rewrite title |
+| Accurate structured data | Visible content facts and currently supported schema eligibility | Recommend only truthful supported markup; use relevant official validator/Rich Results Test; inspect errors | Visible-fact↔field map, validation evidence and minimal Patch ticket; schema ≠ ranking/citation guarantee |
+| Friction removal | Mobile task, image weight, actual unnecessary scripts/broken controls | Measure concrete failure, propose smallest image/script/interaction fix. Evaluate optional llms.txt only for an identified compatible consumer | Repro case, user impact, targeted change and same-task recheck; llms.txt is not a Google requirement or proven boost |
+
+## Select, don't concatenate
+
+Example: comparison page already appears for buyer queries but loses clicks and is absent from repeated cited roundups. Use **S refresh + S information gain + A buyer roundup**: verify current price-per-use and honest limitations, add missing answer to the existing page, then prepare a precisely evidenced suggested addition to the actually cited list. Do not open 35 projects. Required result: exact URL/source, owner, baseline, smallest change, acceptance and next observation date.
