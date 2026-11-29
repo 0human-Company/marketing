@@ -34,4 +34,3 @@ The eighteen families in the actual Astra final are organized here as four share
 [Coverage](evidence/coverage.json) · [Method and limits](evidence/README.md) · [Conflicts](evidence/conflicts.md) · [Licensing](evidence/licenses.md) · [Dated tooling annex](reference/tooling-2026-11-29.md) · [Packets](packets/README.md)
 
 The large original compendium is a provenance archive, not a default runtime reading path. Full-source preservation, source mapping, selected-range synthesis and semantic coverage are separate claims. This does not claim to have semantically deduplicated the entire archive. Rollback is a revert of additive knowledge files.
-

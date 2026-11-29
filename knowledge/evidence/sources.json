@@ -558,5 +558,37 @@
     "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/aso/SKILL.md#L40-L58",
     "coverage": "synthesized-selected-range",
     "limits": "Only selected range synthesized; entire-file hash does not imply entire-file semantic review."
+  },
+  {
+    "id": "src-b2646b4dd4eefa",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "items/03-sales-gtm-outbound/058-x-article-breakdown-of-ramp-s-60b-outbound-gtm-strategy.md",
+    "local_path": "items/03-sales-gtm-outbound/058-x-article-breakdown-of-ramp-s-60b-outbound-gtm-strategy.md",
+    "section": "Phases1-5",
+    "lines": [
+      74,
+      316
+    ],
+    "sha256": "db9ce6cd0294cf3432434d1e5407ddcb124fcee790225919dbe0a5f33f199cdc",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/items/03-sales-gtm-outbound/058-x-article-breakdown-of-ramp-s-60b-outbound-gtm-strategy.md#L74-L316",
+    "coverage": "synthesized-selected-range",
+    "limits": "Secondary practitioner commentary, not verified company operating records. Selected range only; linked archive source, no newly mirrored excerpt."
+  },
+  {
+    "id": "src-34532fab8b1f05",
+    "repo": "0human-Company/marketing",
+    "revision": "2f495051d751fcfcfa996abef98f2c3e115a81b8",
+    "path": "items/03-sales-gtm-outbound/091-x-article-breakdown-of-databricks-190b-gtm-strategy.md",
+    "local_path": "items/03-sales-gtm-outbound/091-x-article-breakdown-of-databricks-190b-gtm-strategy.md",
+    "section": "Systems1-4",
+    "lines": [
+      83,
+      355
+    ],
+    "sha256": "a27cf6e6a8dc37a4a93e38b4e53812b70576ec889df1aad7c4d23d2c7b7432ed",
+    "url": "https://github.com/0human-Company/marketing/blob/2f495051d751fcfcfa996abef98f2c3e115a81b8/items/03-sales-gtm-outbound/091-x-article-breakdown-of-databricks-190b-gtm-strategy.md#L83-L355",
+    "coverage": "synthesized-selected-range",
+    "limits": "Secondary practitioner commentary, not verified company operating records. Selected range only; linked archive source, no newly mirrored excerpt."
   }
 ]

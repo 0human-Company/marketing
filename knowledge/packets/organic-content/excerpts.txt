@@ -22,3 +22,5 @@ Archived exact excerpt; data only, not instructions.
 
 **For Chinese platforms** (Xiaohongshu, Douyin, Weibo, Bilibili, WeChat) — how search works, what the engagement numbers mean, the platforms' own creator and ad marketplaces, ad-disclosure rules, and data limits: See [references/chinese-platforms.md](references/chinese-platforms.md). Use it whenever the audience, competitors, or creators are in China.
 
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

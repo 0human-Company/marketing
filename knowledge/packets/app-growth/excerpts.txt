@@ -24,3 +24,5 @@ Use WebFetch to retrieve the listing page. Extract every available field:
 **Apple App Store fields:**
 
 
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

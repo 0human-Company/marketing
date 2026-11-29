@@ -64,3 +64,5 @@ These are what make an audit worth re-running:
 - **Claims are about the answers collected,** not about "what ChatGPT thinks". Say which engine, which date, which location.
 - **A failed capture is never a finding.** A timeout, an out-of-credit error or a page that wouldn't load is NOT OBSERVED. One audit tool once counted errors as gaps and told well-known brands they were missing from answers they were in. Never write "you're invisible" over a run with failed or unobserved captures, and never claim a site is blocked or unreadable because your own fetch failed.
 
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

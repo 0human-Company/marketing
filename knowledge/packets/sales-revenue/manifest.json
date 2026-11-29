@@ -11,7 +11,9 @@
   ],
   "selected_sources": [
     "src-002f28dde381d3",
-    "src-7fbb5fa44f231b"
+    "src-7fbb5fa44f231b",
+    "src-b2646b4dd4eefa",
+    "src-34532fab8b1f05"
   ],
   "omissions": [
     "Unselected source ranges and references remain reference-only.",

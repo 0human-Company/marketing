@@ -4,8 +4,17 @@
   "shared": 4,
   "topics": 14,
   "named_skills": 116,
-  "source_selections": 37,
+  "source_selections": 39,
   "archive_originals": 1174,
   "mapping": "implementation mapping from actual Astra final; prior direct mapping unrecovered",
-  "no_model_invocation": true
+  "no_model_invocation": true,
+  "full_source_batch_totals": {
+    "eligible_files": 1170,
+    "unique_text_files": 1170,
+    "eligible_bytes": 14663965,
+    "unique_text_bytes": 14663965,
+    "segments": 1175,
+    "planned_batches": 120,
+    "wrapper_aliases": 629
+  }
 }

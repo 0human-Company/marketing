@@ -85,3 +85,5 @@ You move the four levers like this:
 
 **Implication for offer construction**: most "lower the price" requests are actually "raise the numerator or lower the denominator" requests. Price is the comparison, not the value.
 
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

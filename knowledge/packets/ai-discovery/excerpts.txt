@@ -100,3 +100,5 @@ Google explicitly says:
 - For Google AI Overviews / AI Mode specifically: optimize for people and core Search, full stop. Strong E-E-A-T, original information, semantic HTML, clean indexability.
 - For ChatGPT/Claude/Perplexity: layer on the extractable structure + llms.txt + machine-readable files. When in doubt, write for people and organize for clarity; that satisfies both camps.
 
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

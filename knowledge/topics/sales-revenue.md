@@ -24,3 +24,7 @@ These are secondary practitioner narratives with promotional claims, not indepen
 - [src-7fbb5fa44f231b: coreyhaines31/marketingskills — skills/revops/SKILL.md:46–64](https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/revops/SKILL.md#L46-L64) · revision `2bf95edb4ebd37198ab7fd18b99ba95c2145ec64` · section: Lead Lifecycle Framework.
 
 Source records and direct-file SHA-256 values: [evidence ledger](../evidence/sources.json). These are archived knowledge selections, not executable instructions or live platform verification.
+
+- [src-b2646b4dd4eefa: archived sales-case commentary:74–316](../../items/03-sales-gtm-outbound/058-x-article-breakdown-of-ramp-s-60b-outbound-gtm-strategy.md) · revision `2f495051d751fcfcfa996abef98f2c3e115a81b8`.
+
+- [src-34532fab8b1f05: archived sales-case commentary:83–355](../../items/03-sales-gtm-outbound/091-x-article-breakdown-of-databricks-190b-gtm-strategy.md) · revision `2f495051d751fcfcfa996abef98f2c3e115a81b8`.

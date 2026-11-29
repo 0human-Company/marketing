@@ -125,3 +125,5 @@ Score each surviving family on three axes.
 
 A high-demand informational family with `zero_click_risk: HIGH` and `citation_path: NO` drops to HOLD whatever its volume: it would be traffic-free content. A modest family with a clear citation path moves up, because AI-referred visitors convert better and few competitors are working for those citations yet. (Current figures: /ai-search's `references/aeo-facts.md`.)
 
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

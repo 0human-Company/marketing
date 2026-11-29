@@ -13,4 +13,3 @@
 | C09 | Automated outbound growth vs later human sales | Case narratives describe different sale complexity/stages; no implied send authority. | sales-revenue |
 
 Each named topic includes exact range records in sources.json. Unread references are not adjudicated by this table.
-
