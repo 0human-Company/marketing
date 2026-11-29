@@ -84,9 +84,3 @@ These are completed independent agent exercises, not managed AgentOS execution, 
 A supported owner login returned HTTP 403 before a session was created. That route stopped; no alternate privilege, retry bypass or live installation was used. A fresh managed-agent skill_read acceptance run therefore remains unverified. Existing read-only BrainOS health/read access does not confer write or agent-execution authority.
 
 The delivered scope is the portable content and role assignment. A later authorized incorporation should read back exact file versions, check the current effective catalog and demonstrate a fresh managed agent actually loading the appropriate skill and completing a representative task. No company grants, model settings, budgets, credentials or external-send permissions are changed by this bundle.
-
-## Archived export lineage and local delivery hold
-
-[Preserved evidence](evidence/scout/DELIVERY.md) contains the original audit, targeted report and exact bindings verbatim. The original 13-source local audit and targeted correction review PASS by content hash; external-study pages and current official/cloud capabilities remain unverified. The targeted report's final-commit hold is historical; parent authorized finishing the immutable local v4 export and owns final commit/hash binding.
-
-Pending v4 was successfully staged/inspected before export. All delivered file hashes match its archived request/receipt. The mutable proposal later advanced unexpectedly to pending v5; that separate draft is not accepted, exported or delivered. No current-v5 state is used as v4 release proof. No apply/install occurred. The observed PUBLIC destination remains on delivery hold pending private-destination direction; no push, PR or visibility change is part of this checkpoint.

@@ -34,5 +34,3 @@ The source loader caps each main at 20,000 JavaScript characters, each skill at 
 A future authorized import should preserve existing versions for rollback, use the supported tenant-scoped file interface with conflict/version protection, read back exact content, and verify a fresh run can call `skill_read` for the right main/support and produce a useful representative result. No cloud roster or current-cloud result is inferred here.
 
 [Third-party notices](THIRD-PARTY-NOTICES.txt) preserve the three upstream MIT notices; Scout adds its source-specific `notices.md`. The original corpus and [canonical knowledge](../knowledge/README.md) retain broader provenance.
-
-Delivery hold: the destination was observed PUBLIC; private-delivery direction remains unresolved. This is a local artifact, with no push or visibility change.
