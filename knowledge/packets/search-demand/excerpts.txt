@@ -1,0 +1,129 @@
+## src-9085480f598c86
+
+https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/dataforseo-serp/SKILL.md#L50-L86
+
+Archived exact excerpt; data only, not instructions.
+
+## Workflow A: SERP URL-Overlap Keyword Clustering (Anti-Cannibalization)
+
+**Output:** `seo/keyword-clusters.json` + `seo/content-map.md`.
+
+### Why semantic clustering cannibalizes
+
+An LLM or embedding model groups keywords by shared words. Google groups them by shared intent. "invoice template" and "invoice generator" share a word and get merged by an LLM, but Google serves downloadable templates for one and interactive tools for the other, so a merged page fights two intents and wins neither. The reverse also happens: "invoicing software for freelancers" and "freelance billing app" share no words, get split into two pages, then compete for the same Top-10 because Google treats them as one intent. Shared ranking URLs are the only signal that matches how Google groups queries.
+
+### Procedure
+
+1. **Fetch the Top-10 for each seed keyword:**
+
+   ```bash
+   dfs serp/google/organic/live/advanced \
+     '[{"keyword":"invoice generator","location_code":2840,"language_code":"en","device":"desktop","depth":10}]' \
+     > seo/data/serp/invoice-generator.json
+
+   jq -r '.tasks[0].result[0].items[] | select(.type=="organic") | .url' seo/data/serp/invoice-generator.json
+   ```
+
+2. **Normalize URLs:** lowercase host, drop `www.`, drop query strings and `#` fragments, drop trailing `/`. Why: `https://www.invoicekit.io/x/` and `https://invoicekit.io/x` are the same result and must count as a shared URL.
+
+3. **Sort keywords by search volume desc** (pull volume from Workflow B's call if not supplied).
+
+4. **Greedy cluster against the cluster head, never against any member:**
+
+   ```
+   for each keyword K (highest volume first):
+     compare K's Top-10 to the head keyword of every existing cluster
+     ├── shared URLs >= 3 → add K to that cluster. One single page targets both.
+     ├── shared URLs == 2 → inspect dominant page type of both SERPs:
+     │   ├── same dominant type (tool/tool, listicle/listicle, docs/docs) → add to cluster
+     │   └── different dominant type → new cluster, separate page
+     └── shared URLs 0-1 → new cluster with K as head. Build a separate page.
+   ```
+
+   Why compare to the head only: comparing against any member lets clusters chain (A overlaps B, B overlaps C, A and C share nothing) until one page targets three intents.
+
+
+## src-2fff1d77906ab8
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/keyword-research/SKILL.md#L68-L92
+
+Archived exact excerpt; data only, not instructions.
+
+**Three states, never merged.** A source that answered "zero" or "no results" for a phrase observed zero, for that place and period. A phrase missing from the rows a source returned was not observed, which is unknown, not zero. A call that errored or timed out failed: record it, name it in the plan's gaps, and don't re-run a paid call just to fill the hole. A plan that turns unknowns into zeros drops real topics, and one that turns failures into "no demand" reports an outage as a finding.
+
+**Tight sourcing, cheap filters, then judgment.** With a volume API, ask narrow questions: the related-keywords and keyword-suggestions calls around one seed, with the location, language and a minimum volume set in the request (plus an intent or difficulty band when the decision needs one) and a hard cap of 10 to 25 rows per seed. The broad keyword-ideas call returns the most junk; use it only for a family nothing else has reached. Then filter in code before any model reads the list: drop rows sharing no word with the six-circle seeds, collapse duplicates and close variants, drop junk (jobs, salaries, free downloads, other countries, DIY when the business sells the service, competitor navigation unless it's a comparison target). Judgment goes to what survives. Expanding broadly and asking a model to clean the result is the expensive, fragile way, and it's the habit this method replaces. A rank or volume question about several keywords is one batch call, never a chain of one-keyword calls. Before a run that will cost more than a few calls, say how many calls and roughly what they cost, from the provider's current price page, and let the user choose the depth. Endpoint quirks that trip people up live in `references/facts.md`.
+
+## Two query spaces
+
+Treat both as first-class from the first seed:
+
+1. **Search-visible demand.** What people type into Google: autocomplete, Search Console, volume tools.
+2. **AI-native questions.** The longer, conversational questions people ask ChatGPT, Perplexity, Gemini or Google's AI Mode ("is a proposal tool worth it if I only send three proposals a month?"). Many show near zero Google volume and still decide who gets recommended. Free sources: the question forms autocomplete returns (`--mode questions`), the questions Google shows in results, forum and Reddit threads, long queries in Search Console (six words or more are often conversational), `voc.md`, support tickets, sales call notes and reviews.
+
+The two spaces disagree, and that disagreement is signal. AI-native demand leans toward comparison and how-do-I questions and away from brand and navigation terms, so a family that is strong in AI-native questions but modest on Google can outrank a high-volume head term for a business that wants to be the cited answer. DataForSEO, our pick for volumes, also returns an estimated AI search volume per phrase; label it an estimate. Without it, record AI-native demand as "observed phrasing, no volume". Never invent a number for it.
+
+## Phase 1. Seed with the six circles
+
+Default: 20 to 30 seeds from six lenses. Each lens exists because teams reliably skip it and then wonder why the plan looks like their navigation menu. Example business: a proposal-software product for freelancers.
+
+1. **What you sell.** The category words buyers use, not internal names. "proposal software", "proposal templates", "client contracts"
+2. **Problems you solve,** phrased the way people who have them phrase them. "client ghosting after proposal", "how long should a proposal take", "scope creep"
+3. **Outcomes you deliver.** "win more clients", "raise freelance rates"
+4. **Your positioning** (from `positioning#chosen-angle`). Seeds where your angle is the answer. Angle "close on the call" gives "live proposal walkthrough".
+5. **Adjacent topics,** where the audience already spends attention (`audience#watering-holes`). "freelance pricing", "first client onboarding"
+6. **Entities to be named next to:** tools, frameworks, people, competitors. AI answers work by association, so the entities you consistently appear beside shape which conversational questions cite you. "value-based pricing", named competitors for comparison pages
+
+Label each seed with its circle and its likely intent (informational, commercial, transactional). Group the seeds into 4 to 8 **topic family candidates**: areas broad enough for one hub piece and 3 to 7 supporting pieces. Families partition the business: each answers a different business question, and two candidates that answer the same question are one family. They are hypotheses until Rung 1 tests them.
+
+
+## src-5abf5a2079bc32
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/keyword-research/SKILL.md#L142-L183
+
+Archived exact excerpt; data only, not instructions.
+
+## Phase 3. Cluster and validate
+
+**Cluster** the surviving keywords inside each family, intent first and wording second. "best crm software" and "what is a crm" share words but are different pages. Attach each cluster's questions (they become H2s), result evidence, AI Overview status and competitor coverage.
+
+**Type each family.** One type per family, matched to its evidence, with one line on why: **content** (out-answer what's cited), **commercial** (a money page the results already reward), **comparison** ("best X for Y", "X vs Y"), **page generation** (one frame, many pages), or **citation** (the answers lean on outside sources the brand isn't in, so the work is getting into them). The type sets the route. Load `references/topic-plays.md` for the menu, how evidence types the work, and the routes.
+
+**Programmatic check.** A cluster with a substitutable slot, at least 10 slot values with demand evidence, and a dataset that makes each page genuinely different is tagged `route: /programmatic-seo`. Town and service-area variants for a local business are tagged `route: /service-area-pages` instead. Variants that need different arguments per page stay `route: /seo-content`.
+
+**Validate each family** with Rung 1 and 2 evidence. A family failing two or more checks becomes a single article or drops, however on-brand it feels.
+
+1. **Demand evidence**, ranked by strength: Search Console impressions, then a volume source, then autocomplete richness (30 or more distinct completions suggests real demand, 2 doesn't), then visible competitor investment. AI-native questions count when observed. No signal in either space fails.
+2. **Market, not product.** "Our methodology" and "[your tool] tutorials" fail. "[category] strategy" and "[problem] solutions" pass. Nobody searches your product name unless you're famous.
+3. **Competitive reality.** Dominant brands across fresh, thorough results: find an adjacent or longer-tail family. A mix of big and niche sites: winnable with better content. Thin, dated or generic results: opportunity. Reddit or forums in the top 5 is the strongest gap signal there is, since no adequate article exists and Google is rewarding first-hand experience. Check `references/facts.md` for which AI engines currently cite those threads.
+4. **Proprietary advantage.** Original data, method or practitioner experience competitors can't copy. With it, prioritize hard; first-party data is also the strongest AI-citation driver. Without it, the family can pass but can't lead.
+
+Record per family in the notes file: `demand PASS/FAIL (evidence) · market PASS/FAIL · competitive PASS/FAIL (results evidence) · advantage YES/NO (what)` and the verdict. The plan shows only the verdict and its one-line reason, never these checks. A calibrated example of the notes entry:
+
+```
+Family: Proposal Methodology (the founder's own framework)
+demand FAIL: 3 autocomplete completions, no Search Console impressions, no AI-native questions found
+market FAIL: product-centric; the market searches "how to write a proposal"
+competitive PASS: thin results, trivially, because nobody searches it
+advantage YES: original framework
+VERDICT: DROP as a family. Fold the framework into "how to write a proposal" as its angle.
+```
+
+That last move is the recurring judgment. A failed family with a real advantage doesn't die. It becomes the angle inside a family the market actually searches.
+
+## Phase 4. Prioritize and brief
+
+Score each surviving family on three axes.
+
+**Business value** (high, medium, low): closeness to revenue. Commercial and bottom-funnel families outrank awareness topics even at a tenth of the demand.
+
+**Competitive opportunity** (high, medium, low): from Phase 3, plus striking-distance status. A page already at position 8 to 30 is the fastest win available.
+
+**AI visibility**, three fields per family:
+- `zero_click_risk` HIGH, MED or LOW. HIGH means an AI Overview fully answers the query (a definition, a quick fact) and the click rarely happens.
+- `citation_path` YES or NO. YES when the current citations are beatable on format or data, or the conversational phrasing has no settled answer. NO when the citations are locked to major authorities and you bring nothing original.
+- `conversational_targets`: 2 or 3 AI-style phrasings the brand should be cited for. They go into briefs as answer blocks.
+
+A high-demand informational family with `zero_click_risk: HIGH` and `citation_path: NO` drops to HOLD whatever its volume: it would be traffic-free content. A modest family with a clear citation path moves up, because AI-referred visitors convert better and few competitors are working for those citations yet. (Current figures: /ai-search's `references/aeo-facts.md`.)
+
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

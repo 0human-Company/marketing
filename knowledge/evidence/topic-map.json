@@ -1,0 +1,78 @@
+{
+  "research-evidence": [
+    "src-f572057aad0698",
+    "src-8feec5cc716a8e",
+    "src-9aa21b5cd5297b"
+  ],
+  "positioning-offers": [
+    "src-4c3a2c264b22ef",
+    "src-2c2378d814f982",
+    "src-638959a27fafcb"
+  ],
+  "voice-editorial": [
+    "src-5d9e6a97d0e0ed",
+    "src-9726345c0bc03f",
+    "src-4c3a2c264b22ef"
+  ],
+  "measurement": [
+    "src-e83851f12ec78a",
+    "src-c907b488a98604"
+  ],
+  "search-demand": [
+    "src-9085480f598c86",
+    "src-2fff1d77906ab8",
+    "src-5abf5a2079bc32"
+  ],
+  "technical-search": [
+    "src-f1a8de9df7874b"
+  ],
+  "ai-discovery": [
+    "src-473d397a18312d",
+    "src-43d793d898761b",
+    "src-b31bc6b12400e2",
+    "src-f35dd0ce5be358"
+  ],
+  "content-lifecycle": [
+    "src-2b97552192361c",
+    "src-9b7a7fa3df964b"
+  ],
+  "local-growth": [
+    "src-a8edcb209a09bd"
+  ],
+  "paid-acquisition": [
+    "src-b9aeaeb7b14af9"
+  ],
+  "conversion-retention": [
+    "src-46998e033b450c"
+  ],
+  "lifecycle": [
+    "src-aa73707f7a0921"
+  ],
+  "organic-content": [
+    "src-e8abd1cf14ddbe",
+    "src-06fd15b6b55893"
+  ],
+  "creative-production": [
+    "src-ec6c287120f1be",
+    "src-b780ca55c870a2",
+    "src-960318338e2d43",
+    "src-0f989ab65b8239",
+    "src-2e5d94a25aacf0"
+  ],
+  "earned-distribution": [
+    "src-927f0f727a8ae8"
+  ],
+  "sales-revenue": [
+    "src-002f28dde381d3",
+    "src-7fbb5fa44f231b",
+    "src-b2646b4dd4eefa",
+    "src-34532fab8b1f05"
+  ],
+  "planning-learning": [
+    "src-2b6edc00f6622e",
+    "src-b88982237707b5"
+  ],
+  "app-growth": [
+    "src-f8730643a5a7f4"
+  ]
+}

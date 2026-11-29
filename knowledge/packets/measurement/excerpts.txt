@@ -1,0 +1,68 @@
+## src-e83851f12ec78a
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/ads-incrementality-check/SKILL.md#L88-L129
+
+Archived exact excerpt; data only, not instructions.
+
+## Phase 1: Pick the denominator
+
+For a business where most leads phone in, the phone log is the truth. Pull 60 days or
+more before the test from the phone system (Quo or OpenPhone, CallRail, RingCentral, Google
+Voice, a carrier portal) and read it into four daily measures:
+
+1. **Inbound calls, raw.** Coarse. Includes spam, misdials and customers calling about
+   jobs already booked.
+2. **Answered inbound calls 30 seconds or longer, on the lines the public uses.** Strips
+   spam, misdials and hang-ups. The single best measure.
+3. **Unique callers.** One customer calling five times is one caller.
+4. **Google Business Profile call clicks**, from the profile's Performance view, by day
+   or week. This is the surface the campaign claims, so it must be in the table.
+
+Two more when the data allows: **new callers** (numbers not seen in the log before), the
+closest thing to new customers, and **booked jobs per week** from the job system, the money
+measure, slower and noisier.
+
+Run the script on the export. It guesses the columns, prints its guesses, and accepts
+overrides:
+
+```
+python3 ${CLAUDE_SKILL_DIR}/scripts/call_log.py pause-test calls.csv \
+  --before 2026-03-02:2026-03-29 --during 2026-03-30:2026-04-26 \
+  --after 2026-04-27:2026-05-24 --line "Main" --exclude staff-numbers.txt --utc-offset -6
+```
+
+The columns it guessed and the numbers it excluded go in `notes.md`, never in the readout.
+
+Cleaning that changes the answer:
+
+- Filter to the public lines and inbound calls. Drop staff, vendor and known spam numbers.
+- Don't count with an automatic call classifier until you've checked its coverage. In the
+  case above, the classifier had marked every call in the month "uncertain", so it couldn't support any comparison.
+- Expect status calls. A large share of customer calls can be about jobs already in motion (arrival time, invoice, parts).
+  Ads don't move those calls. They dilute the signal, which is why unique and new callers
+  sit beside the raw count.
+
+**If the business sells online,** the denominator is orders, signups or booked demos from
+the store, payment or CRM system, split into new and returning customers. Branded search,
+retargeting and view-through conversions are the usual suspects, and the rest of the
+method is unchanged.
+
+
+## src-c907b488a98604
+
+https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/skills/ai-search/SKILL.md#L42-L50
+
+Archived exact excerpt; data only, not instructions.
+
+## Measurement rules (all modes)
+
+These are what make an audit worth re-running:
+- **Sample, don't sweep.** 10 to 15 questions is the useful range. Freeze them verbatim in the audit; MONITOR repeats exactly that list.
+- **Count over what you observed.** Report "named in 7 of 12 observed answers", never "58% visible" over questions you attempted. A question whose answer you couldn't capture is NOT OBSERVED, never ABSENT.
+- **Four states per answer and entity:** CITED (its own site is a source), MENTIONED (named, but its site isn't a source, so others tell its story), ABSENT (the answer was observed and it isn't there), NOT OBSERVED.
+- **Answers vary run to run.** Repeated runs of the same prompt share only a minority of their sources (figures in `references/aeo-facts.md`). Run the top questions twice or across engines, and treat one run as a sample.
+- **Claims are about the answers collected,** not about "what ChatGPT thinks". Say which engine, which date, which location.
+- **A failed capture is never a finding.** A timeout, an out-of-credit error or a page that wouldn't load is NOT OBSERVED. One audit tool once counted errors as gaps and told well-known brands they were missing from answers they were in. Never write "you're invisible" over a run with failed or unobserved captures, and never claim a site is blocked or unreadable because your own fetch failed.
+
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

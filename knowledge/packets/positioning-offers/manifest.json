@@ -1,0 +1,29 @@
+{
+  "topic": "positioning-offers",
+  "ask": "packets/positioning-offers/ask.txt",
+  "attachments": [
+    "shared/positioning-offers.md",
+    "shared/research-evidence.md",
+    "shared/voice-editorial.md",
+    "shared/measurement.md",
+    "packets/positioning-offers/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-4c3a2c264b22ef",
+    "src-2c2378d814f982",
+    "src-638959a27fafcb"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}

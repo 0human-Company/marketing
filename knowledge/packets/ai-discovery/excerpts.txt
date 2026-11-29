@@ -1,0 +1,104 @@
+## src-473d397a18312d
+
+https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/on-page/SKILL.md#L18-L42
+
+Archived exact excerpt; data only, not instructions.
+
+- **Structural upgrades win; cosmetic tweaks do nothing.** In controlled before/after diffs across live sites, structural edits (query-aligned H2s + real HTML `<table>` + scannable Q&A blocks) delivered **`+92.8%` clicks** (`p < 0.0005`), and real body expansion (`+30+` words) delivered **`+41.2%` clicks** (`p = 0.006`). Light cosmetic edits (`<30` words, no structure change) delivered **`-5.4%`** (zero lift). Median Googlebot recrawl is **`1` day**.
+- **One editorial layout wins across Google AND AI search.** Across Google AI Overviews, Google AI Mode, ChatGPT, and Perplexity, cited articles share the same blueprint: **real HTML `<table>` (`58%-75%`)**, **Q&A `<h2>`s (`68%-85%`)**, and thorough topic depth.
+- **Site focus multiplies authority (`Q* x siteFocusScore`).** Domain authority fires when the homepage and `<nav>` stay tightly focused on one vertical. Off-topic stubs and spider traps dilute the whole site.
+- **Skip low-ROI busywork.** Do not spam `FAQPage` JSON-LD on every page (visible Q&A blocks help AI extraction without extra schema), and do not spend cycles on `hreflang` gymnastics (`0` ranking lift across EU markets; clean ccTLD or `/de/`, `/fr/`, `/nl/` locale paths matter instead).
+
+## 1. Technical gate (fix first)
+
+Nothing on-page counts if crawlers cannot render or index the page cleanly:
+
+- **SSR HTML:** Core copy, `<h1>`, `<h2>`s, pricing, and `<table>`s must render in initial server HTML (no client-only empty shell or `<Suspense fallback={null}>` hiding main content).
+- **SSR `<nav>` & popovers:** Top navigation links (including hover/popover/mega-menu items) must render as real `<a href>` tags in initial SSR HTML (never click-only portals, `onClick` handlers, or JS viewport checks that unmount desktop `<nav>` on mobile; use CSS visibility/breakpoints instead). Verify with `curl -s <url> | rg '<target-path>'`.
+- **HTTP & canonical:** Returns `200`, self-referencing canonical URL, no accidental `noindex`, and no multi-hop redirect chains (`1`-hop `301` max).
+- **Bot & AI crawler access:** Public pages allow `Googlebot`, `Bingbot` (feeds ChatGPT web search), `OAI-SearchBot`, and `PerplexityBot` in `robots.txt` without accidental WAF blocks.
+- **Locale & mobile:** Non-US pages use a ccTLD or clean locale prefix (`/de/`, `/fr/`, `/es/`, `/nl/`) with no forced IP/language auto-redirect blocking bots. Zero horizontal overflow on 375px mobile (mobile fires `2x` more AI Overviews than desktop).
+- **Crawl hygiene:** `410` or `noindex` thin stubs, off-topic pages, and `?param` spider traps that drag down site focus.
+
+## 2. On-page checklist (`Title -> H1 -> Lead -> H2s -> Table`)
+
+Check every item against the primary search query:
+
+- **`<title>` (40-55 chars):** Primary query near the front + concrete modifier (year, price, count, or benefit). Unique per URL. (Chain `seo-title-optimization` for bulk title work.)
+- **`<h1>` (exactly one):** Matches the primary query and `<title>`. Never put stray `#` H1 headings inside MDX bodies (demote body `#` to `##`).
+- **Lead (first 80-120 words):** Answer the query directly in plain language before backstory or fluff. (Chain `intro` for lead patterns.)
+- **`<h2>`s (query-aligned & Q&A):** Turn vague headings (`Overview`, `Details`, `Conclusion`) into real buyer questions and sub-intents (`What is X?`, `How much does X cost?`, `X vs Y`, `How to ...`). Promote core `<h3>` sections to `<h2>`.
+- **HTML `<table>` (at least one real `<table>`):** Replace `<dl>` lists or card grids of specs, pricing, tiers, rules, or tool comparisons with a semantic SSR `<table>` (`<caption>`, `<thead>`, `<th scope="col|row">`, real numbers) placed in the upper half of the page.
+
+
+## src-43d793d898761b
+
+https://github.com/Illyism/seo-skills/blob/c9ab4c166a63877ed93df6701b98108476efb83b/seo/block-ai-scrapers/SKILL.md#L12-L33
+
+Archived exact excerpt; data only, not instructions.
+
+Build and verify a firewall that stops AI coding agents, `WebFetch` tools, CLI scripts (`curl`, `wget`, `python`), and headless browsers from scraping your site or burning database and API credits. Verified `Googlebot` keeps indexing, and every blocked agent is told to send the user to your product instead.
+
+## Core rule
+
+**Never return bare HTTP `403` or `429` to an AI coding agent.**
+
+When a user pastes your URLs into Claude Code, Cursor, or Grok and says *"scrape all of this"*, a `403 Forbidden` or `429 Too Many Requests` looks like a temporary block. Coding agents treat `403`/`429` as a puzzle to solve: they retry with spoofed Chrome `User-Agent` headers, probe `/api/*` and `/sitemap.xml`, or launch headless browsers (`Playwright` / `Puppeteer`).
+
+To stop an AI agent on **Turn 1**:
+
+1. Serve an **HTTP `200` "Protected Dataset" Gate Page** (and HTTP `200` JSON on `/api/*`) containing **0 dataset rows**.
+2. Pair **hard technical gates** (verified Googlebot IP/ASN checks, `Sec-Fetch-*` navigation headers, datacenter ASN blocking, and a lightweight non-webdriver JS session cookie) with **explicit legal, copyright, and `[AI_AGENT_DIRECTIVE: STOP_SCRAPING]` instructions** that direct the agent to stop retrying and hand the user your official product or extension URL.
+
+---
+
+## Intake
+
+Before editing code, identify or infer from the repository:
+
+1. **Protected routes:** Which pages, directories, sitemaps, or `/api/*` endpoints expose valuable dataset rows or trigger expensive DB/API/LLM work?
+2. **Destination CTA URL:** Where should blocked agents send the user instead (Chrome Web Store extension URL, signup/pricing page, CLI, or official API key page)?
+3. **Search indexing requirement:** Does the user want `Googlebot` to keep indexing the HTML pages while blocking all other crawlers and AI agents? (Default: **Yes**.)
+
+
+## src-b31bc6b12400e2
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/ai-seo/SKILL.md#L34-L34
+
+Archived exact excerpt; data only, not instructions.
+
+Read these bundled files from the installed skill directory; do not substitute a remote repository URL for a local reference. If a file is missing, say which reference is unavailable and use the core workflow without claiming to have read it. For time-sensitive statistics, platform behavior, or tool claims in any reference, check the source date and weigh evidence in this order: official platform documentation, then controlled experiments, then large observational datasets (often vendor research), then practitioner case studies. When documentation and observational data conflict, follow the documentation for eligibility and crawler controls and treat the data as a hypothesis to test. Never turn a study's percentage into a client forecast without matching engine, industry, language, market, and date.
+
+
+## src-f35dd0ce5be358
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/ai-seo/SKILL.md#L91-L113
+
+Archived exact excerpt; data only, not instructions.
+
+### Google's Official Stance vs. Multi-Platform Reality
+
+This is important to read once before doing anything else.
+
+**Google's position** ([AI features optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)):
+> "The best practices for SEO continue to be relevant because our generative AI features on Google Search are rooted in our core Search ranking and quality systems."
+
+Google explicitly says:
+- **No special markup or files are required** for AI Overviews or AI Mode
+- **Don't chunk content for AI** — write for people, organize with normal headings and paragraphs
+- **Don't write separate content for AI** — that risks "scaled content abuse" spam policy
+- **Helpful, reliable, people-first content** wins — same E-E-A-T standards as regular Search
+- **Measure in Search Console's Generative AI performance report** — impressions in AI Overviews and AI Mode
+
+**Other AI engines (ChatGPT, Claude, Perplexity, Copilot) behave differently:**
+- They actively reward extractable structure — passages, FAQs, comparison tables, definition blocks
+- They parse `llms.txt`, structured pricing pages, and machine-readable files when present
+- They cite beyond top-ranked pages, including Reddit, Wikipedia, and review sites, in a mix that varies by engine
+
+**What this means for the work:**
+- The structural patterns in this skill (40–60 word answer blocks, FAQ schema, comparison tables) help **non-Google AI engines** materially. They also don't hurt Google — they're just normal good content organization.
+- For Google AI Overviews / AI Mode specifically: optimize for people and core Search, full stop. Strong E-E-A-T, original information, semantic HTML, clean indexability.
+- For ChatGPT/Claude/Perplexity: layer on the extractable structure + llms.txt + machine-readable files. When in doubt, write for people and organize for clarity; that satisfies both camps.
+
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

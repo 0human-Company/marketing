@@ -1,0 +1,29 @@
+{
+  "topic": "research-evidence",
+  "ask": "packets/research-evidence/ask.txt",
+  "attachments": [
+    "shared/research-evidence.md",
+    "shared/positioning-offers.md",
+    "shared/voice-editorial.md",
+    "shared/measurement.md",
+    "packets/research-evidence/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-f572057aad0698",
+    "src-8feec5cc716a8e",
+    "src-9aa21b5cd5297b"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}

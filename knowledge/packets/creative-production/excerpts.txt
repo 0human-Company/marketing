@@ -1,0 +1,23 @@
+## src-2e5d94a25aacf0
+
+https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/video/SKILL.md#L42-L55
+
+Archived exact excerpt; data only, not instructions.
+
+Pick the right tool for the job:
+
+| Approach | Fits | Tools | When to Use |
+|----------|----------|-------|-------------|
+| **Programmatic** | Templated, data-driven, batch video | Remotion, Hyperframes | Product updates, personalized videos, recurring content |
+| **AI Generation** | Original footage from text/image prompts | Veo, Runway, Kling, Seedance | B-roll, hero shots, creative visuals you can't film |
+| **AI Avatars** | Talking-head presenter without filming | HeyGen, Synthesia | Explainers, tutorials, multilingual content |
+| **Editing/Repurposing** | Cutting long-form into short clips | Descript, Opus Clip, CapCut | Podcast/webinar → social clips |
+
+---
+
+## Programmatic Video
+
+Build videos with code. Fits repeatable, templated, or data-driven video at scale.
+
+[END ARCHIVED EXCERPTS]
+[END ARCHIVED EXCERPTS]

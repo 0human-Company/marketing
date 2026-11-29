@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "family_count": 18,
+  "shared": 4,
+  "topics": 14,
+  "named_skills": 116,
+  "source_selections": 39,
+  "archive_originals": 1174,
+  "mapping": "implementation mapping from actual Astra final; prior direct mapping unrecovered",
+  "full_source_batch_totals": {
+    "eligible_files": 1170,
+    "unique_text_files": 1170,
+    "eligible_bytes": 14663965,
+    "unique_text_bytes": 14663965,
+    "segments": 1175,
+    "planned_batches": 120,
+    "wrapper_aliases": 629
+  },
+  "no_gemini_invocation": true
+}

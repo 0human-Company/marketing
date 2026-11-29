@@ -1,0 +1,28 @@
+{
+  "topic": "conversion-retention",
+  "ask": "packets/conversion-retention/ask.txt",
+  "attachments": [
+    "topics/conversion-retention.md",
+    "shared/research-evidence.md",
+    "shared/positioning-offers.md",
+    "shared/voice-editorial.md",
+    "shared/measurement.md",
+    "packets/conversion-retention/excerpts.txt"
+  ],
+  "selected_sources": [
+    "src-46998e033b450c"
+  ],
+  "omissions": [
+    "Unselected source ranges and references remain reference-only.",
+    "Company item75 and entire original compendium excluded.",
+    "No new excerpts from unverified-license archived repositories.",
+    "Missing161assets, untranscribed video, OCR uncertainty and path-only material not synthesized."
+  ],
+  "limits": {
+    "ask_chars": 8000,
+    "attachments": 10,
+    "each_bytes": 131072,
+    "total_bytes": 262144
+  },
+  "status": "prepared-not-invoked"
+}

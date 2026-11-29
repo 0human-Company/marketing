@@ -1,0 +1,23 @@
+[
+  {
+    "repo": "Illyism/seo-skills",
+    "revision": "c9ab4c166a63877ed93df6701b98108476efb83b",
+    "original_path": "LICENSE.md",
+    "sha256": "d1f8fa9f8d082835be8b4b82b2c2bf35f2b4fad99f51f4e42163a7a4157f41d6",
+    "notice": "evidence/LICENSE-Illyism.txt"
+  },
+  {
+    "repo": "boringmarketer/boring-marketing-skills",
+    "revision": "bd5aaedab44368d76326d98d488697158b886679",
+    "original_path": "LICENSE",
+    "sha256": "5f762facdd3aaaa304a17e2117498b6073e7d64f25fcd5c3355c0715fc8efa17",
+    "notice": "evidence/LICENSE-boringmarketer.txt"
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "revision": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "original_path": "LICENSE",
+    "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "notice": "evidence/LICENSE-coreyhaines31.txt"
+  }
+]
