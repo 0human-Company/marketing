@@ -79,44 +79,75 @@
       "body_equal": true
     },
     {
-      "name": "search-opportunity",
-      "description": "Turn keyword, SERP and local capability evidence into prioritized search opportunities and differentiated content briefs.",
+      "name": "seo-aeo-visibility",
+      "description": "Find and prioritize buyer-search opportunities, audit AI answers and citations, and produce evidence-backed SEO, AEO and AI-visibility briefs and measurement plans.",
       "scope": "agent",
       "agents": [
         "scout"
       ],
-      "file": "agents/scout/skills/search-opportunity/SKILL.md",
-      "agentos_path": "agents/scout/skills/search-opportunity/SKILL.md",
-      "sha256": "06ed879365fe5ad9c3ce91cd0585d56825613e1f96d8ea66e4a597a06b07e4a9",
-      "bytes": 3255,
-      "characters": 3244,
-      "files": 1,
-      "export": "portable name/description frontmatter; generated procedure body unchanged",
-      "support_files": [],
-      "body_sha256": "9383a362f92da8959e0e4289f061a91cff4a7454b657698a7d5090bf9b8b4963",
-      "original_hash": "e657d80d71f8ddd18387d4acb4dff414b60a0531714234086f439cfdf56062f7",
-      "exported_hash": "06ed879365fe5ad9c3ce91cd0585d56825613e1f96d8ea66e4a597a06b07e4a9",
-      "body_equal": true
-    },
-    {
-      "name": "ai-visibility-review",
-      "description": "Audit observed AI citations, mentions and answer accuracy, then propose evidence-backed discovery improvements without promised ranking lifts.",
-      "scope": "agent",
-      "agents": [
-        "scout"
+      "file": "agents/scout/skills/seo-aeo-visibility/SKILL.md",
+      "agentos_path": "agents/scout/skills/seo-aeo-visibility/SKILL.md",
+      "sha256": "856bef3c279ead113dc0f0106ae9b43ce5e84e44fff84aec6af3ea5ac40940bd",
+      "bytes": 20082,
+      "characters": 19975,
+      "files": 7,
+      "export": "pending Skill Workshop v6 body preserved; name/description frontmatter and flat support paths adapted for AgentOS",
+      "support_files": [
+        {
+          "file": "agents/scout/skills/seo-aeo-visibility/audit-method.md",
+          "agentos_path": "agents/scout/skills/seo-aeo-visibility/audit-method.md",
+          "sha256": "be0179e4d0aa8971e9f6287bb1c69ef3bce70b2a18caa7122fe7ec0f63ba6e6b",
+          "bytes": 11645,
+          "characters": 11626
+        },
+        {
+          "file": "agents/scout/skills/seo-aeo-visibility/notices.md",
+          "agentos_path": "agents/scout/skills/seo-aeo-visibility/notices.md",
+          "sha256": "ce16537af3db63b5bb2eb66004b5473518c681c6da4601fd6ae8ca351b09ff96",
+          "bytes": 3651,
+          "characters": 3651
+        },
+        {
+          "file": "agents/scout/skills/seo-aeo-visibility/search-production.md",
+          "agentos_path": "agents/scout/skills/seo-aeo-visibility/search-production.md",
+          "sha256": "726ba7af0741ac0d63c6373556863b1f62469f31d7c7ea3d1848d1daad6cdcbd",
+          "bytes": 14126,
+          "characters": 14096
+        },
+        {
+          "file": "agents/scout/skills/seo-aeo-visibility/site-data-jobs.md",
+          "agentos_path": "agents/scout/skills/seo-aeo-visibility/site-data-jobs.md",
+          "sha256": "dfa0f65ce780814f97c70b851a0a8dc7959e1049c83ab9915511da3812ce0ec8",
+          "bytes": 6206,
+          "characters": 6165
+        },
+        {
+          "file": "agents/scout/skills/seo-aeo-visibility/source-coverage.md",
+          "agentos_path": "agents/scout/skills/seo-aeo-visibility/source-coverage.md",
+          "sha256": "5ccb2f25868a069dba08abd7bfaa1837883966735a6ba10c881479233337e6d2",
+          "bytes": 12832,
+          "characters": 12804
+        },
+        {
+          "file": "agents/scout/skills/seo-aeo-visibility/tactics-library.md",
+          "agentos_path": "agents/scout/skills/seo-aeo-visibility/tactics-library.md",
+          "sha256": "5aedbd6a2093a3318bdfbb71d51370bebf28baf56788d9ab4dc3aba22dd7715b",
+          "bytes": 13942,
+          "characters": 13871
+        }
       ],
-      "file": "agents/scout/skills/ai-visibility-review/SKILL.md",
-      "agentos_path": "agents/scout/skills/ai-visibility-review/SKILL.md",
-      "sha256": "d0029fd61efe47bf6ee3bdb80eb022e546117863c27224ee68b6222c177b414c",
-      "bytes": 3048,
-      "characters": 3030,
-      "files": 1,
-      "export": "portable name/description frontmatter; generated procedure body unchanged",
-      "support_files": [],
-      "body_sha256": "cb602700e75d89d9683f4d7301952a63fc2f61d74ac86ffbd532969b9e2f6425",
-      "original_hash": "702217681eaf8c8da1d0b9ddb8aea54a53e950d025459aee52ec3c5e99cd44b7",
-      "exported_hash": "d0029fd61efe47bf6ee3bdb80eb022e546117863c27224ee68b6222c177b414c",
-      "body_equal": true
+      "body_sha256": "38777822be5ac70e0bc500ca128568482b8b1d758c920d13469bbc81d64ef6f4",
+      "exported_hash": "856bef3c279ead113dc0f0106ae9b43ce5e84e44fff84aec6af3ea5ac40940bd",
+      "body_equal": true,
+      "workshop": {
+        "proposal": "seo-aeo-visibility-20261129-234dd6c36b",
+        "version": 6,
+        "status": "pending; scan clean; generated artifacts match delivered file hashes; not applied or installed"
+      },
+      "total_characters": 82188,
+      "total_bytes": 82484,
+      "content_base_commit": "ac2f539076e92c87e2066a99696c7f49ac596a07",
+      "content_binding": "Per-file SHA-256 hashes; pending Workshop v6 generated-artifact identity; local independent 13-source plus targeted closure PASS"
     },
     {
       "name": "campaign-positioning",
@@ -221,7 +252,7 @@
   ],
   "assignment_counts": {
     "sentinel": 3,
-    "scout": 4,
+    "scout": 3,
     "rally": 4,
     "pixel": 3,
     "patch": 3,
@@ -231,33 +262,70 @@
     "skill_chars_max": 20000,
     "files_per_skill_max": 12,
     "company_input_chars_max": 120000,
-    "effective_catalog_max": 24
+    "effective_catalog_max": 24,
+    "count_semantics": "JavaScript UTF-16 string length; 20,000 per SKILL.md, 12 files per skill, 120,000 aggregate skill text per launch envelope; 24 effective resolved catalog entries"
   },
   "totals": {
-    "skills": 10,
-    "characters": 31710,
-    "bytes": 31833
+    "skills": 9,
+    "characters": 45411,
+    "bytes": 45612,
+    "count_semantics": "characters and bytes above count SKILL.md files only; aggregate includes every flat support file",
+    "main_files": 9,
+    "support_files": 6,
+    "files": 15,
+    "support_characters": 62213,
+    "support_bytes": 62402,
+    "aggregate_characters": 107624,
+    "aggregate_bytes": 108014
   },
   "source_pins": {
     "Illyism/seo-skills": "c9ab4c166a63877ed93df6701b98108476efb83b",
     "boringmarketer/boring-marketing-skills": "bd5aaedab44368d76326d98d488697158b886679",
     "coreyhaines31/marketingskills": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
   },
-  "coverage": "Practical synthesis of selected methods from18 canonical families;not exhaustive116-skill semantic review. ASO-specific deeper references remain source-only.",
+  "coverage": "Eight non-Scout skills retain selected-method synthesis and original provenance. Unified Scout maps all 13 owner-selected source items in source-coverage.md; local thirteen-saved-source audit plus four targeted corrections PASS by file hash; external-study/current-cloud checks remain unverified, not an exhaustive review of all 116 upstream entries.",
   "unchanged_authority": [
     "No grant/budget/model/credential changes",
     "No sends/publication/deployment authorization",
     "Company/client facts remain in authorized company sources"
   ],
   "validation": {
-    "export_integrity": "10/10 generated procedure bodies byte-identical; portable name/description metadata only",
-    "static_envelope": "PASS",
-    "live_agentos_skill_read": "not performed;owner session login403",
+    "historical_pack": {
+      "export_integrity": "10/10 generated procedure bodies byte-identical; portable name/description metadata only",
+      "static_envelope": "PASS",
+      "live_agentos_skill_read": "not performed;owner session login403",
+      "live_company_installation": "not performed",
+      "local_source_runtime_compatibility": "PASS10skills6rolecatalogs;mockBrainOS",
+      "independent_synthetic_role_exercises": "PASS6roles;parent reviewed full outputs",
+      "runtime_source_commit": "d0c2cb42fdf95e2317d85cc5c6b11da1c9a8bb1e",
+      "resolver_sha256": "eeb3418da1373c1a3e37507e10db6664c8f157957018748752feda9d4dc41bf0",
+      "details": "VALIDATION.md",
+      "status": "Historical ten-skill/six-role baseline before Scout replacement; not current-head acceptance"
+    },
+    "current_scout": {
+      "static_envelope": "PASS current hash-bound actual-source loader, documented-command fixtures, six-role modeled resolver and scoped packaging checks; see VALIDATION.md",
+      "runtime_source_commit": "eb577d16709f2011d5908753633c0e308b5baf86",
+      "runtime_scope": "local actual-source loader with mocked BrainOS; not managed cloud",
+      "workshop_export_integrity": "Unchanged main procedure and all six supports match pending v6 generated artifacts; external receipt binds every file hash",
+      "substantive_acceptance": "PASS local independent 13-saved-source audit plus targeted B007/B012/B060/B112 closure; all seven manifest hashes match acceptance",
+      "content_base_commit": "ac2f539076e92c87e2066a99696c7f49ac596a07",
+      "content_binding": "Pending Workshop v6 export; manifest file hashes; no skill content changes during metadata reconciliation",
+      "acceptance_evidence": "Local independent source audit and targeted closure; exact file hashes recorded below",
+      "acceptance_file_hashes": {
+        "SKILL.md": "856bef3c279ead113dc0f0106ae9b43ce5e84e44fff84aec6af3ea5ac40940bd",
+        "audit-method.md": "be0179e4d0aa8971e9f6287bb1c69ef3bce70b2a18caa7122fe7ec0f63ba6e6b",
+        "notices.md": "ce16537af3db63b5bb2eb66004b5473518c681c6da4601fd6ae8ca351b09ff96",
+        "search-production.md": "726ba7af0741ac0d63c6373556863b1f62469f31d7c7ea3d1848d1daad6cdcbd",
+        "site-data-jobs.md": "dfa0f65ce780814f97c70b851a0a8dc7959e1049c83ab9915511da3812ce0ec8",
+        "source-coverage.md": "5ccb2f25868a069dba08abd7bfaa1837883966735a6ba10c881479233337e6d2",
+        "tactics-library.md": "5aedbd6a2093a3318bdfbb71d51370bebf28baf56788d9ab4dc3aba22dd7715b"
+      }
+    },
+    "current_pack": "Current hash-bound local checks recorded in VALIDATION.md; no fresh managed-cloud catalog or installation",
+    "live_agentos_skill_read": "not performed; historical supported owner login returned HTTP 403",
     "live_company_installation": "not performed",
-    "local_source_runtime_compatibility": "PASS10skills6rolecatalogs;mockBrainOS",
-    "independent_synthetic_role_exercises": "PASS6roles;parent reviewed full outputs",
-    "runtime_source_commit": "d0c2cb42fdf95e2317d85cc5c6b11da1c9a8bb1e",
-    "resolver_sha256": "eeb3418da1373c1a3e37507e10db6664c8f157957018748752feda9d4dc41bf0",
     "details": "VALIDATION.md"
-  }
+  },
+  "updated_at": "2026-11-29",
+  "delivery_hold": "Destination observed PUBLIC; private-delivery direction pending; local checkpoint only, no push"
 }
