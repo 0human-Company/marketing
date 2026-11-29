@@ -21,3 +21,7 @@
 | 131 | [X Article: "SEO Engineering: One Bot, Five Departments, an Entire Agency" (note: include with the "SEO swarm")](131-x-article-seo-engineering-one-bot-five-departments-an.md) | Nicholas Dulait (@NicholasDulait) | Sun 29 Nov 2026, 10:02 WET (UTC+0) |
 
 [← All items](../../INDEX.md) · [Repo home](../../README.md)
+
+## Related
+
+- [How I Rank in AI Everywhere (432,000 AI Mentions) — Julian Goldie SEO](../../articles/juliangoldie--how-i-rank-in-ai-everywhere/article.md) — standalone 400+ tactic AI-visibility playbook, added 29 Nov 2026.

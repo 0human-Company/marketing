@@ -92,3 +92,11 @@ Every Pass-2 item from the compendium, in channel order. Category folders: see [
 | 129 | [X Article: "15 dangerously good content formats founders are using on X right now"](items/06-content-social/129-x-article-15-dangerously-good-content-formats-founders-are.md) | Content & Social | Mubbu (@wizofecom) | Sun 29 Nov 2026, 09:23 WET (UTC+0) | [source](https://x.com/wizofecom/status/2125966819995296256) | `items/06-content-social/129-x-article-15-dangerously-good-content-formats-founders-are.md` |
 | 130 | [X Article: "How to hack X algorithm in 2026 (with examples)"](items/06-content-social/130-x-article-how-to-hack-x-algorithm-in-2026-with-examples.md) | Content & Social | Sabba Keynejad (@sab8a) | Sun 29 Nov 2026, 09:24 WET (UTC+0) | [source](https://x.com/sab8a/status/2125200269009129947) | `items/06-content-social/130-x-article-how-to-hack-x-algorithm-in-2026-with-examples.md` |
 | 131 | [X Article: "SEO Engineering: One Bot, Five Departments, an Entire Agency" (note: include with the "SEO swarm")](items/02-seo-aeo-ai-visibility/131-x-article-seo-engineering-one-bot-five-departments-an.md) | SEO, AEO & AI visibility | Nicholas Dulait (@NicholasDulait) | Sun 29 Nov 2026, 10:02 WET (UTC+0) | [source](https://x.com/nicholasdulait/status/2126266913319739827) | `items/02-seo-aeo-ai-visibility/131-x-article-seo-engineering-one-bot-five-departments-an.md` |
+
+## Additional articles
+
+Standalone X Articles added on top of the 88 channel items.
+
+| Title | Author | Posted | Link | File |
+|---|---|---|---|---|
+| [How I Rank in AI Everywhere (432,000 AI Mentions)](articles/juliangoldie--how-i-rank-in-ai-everywhere/article.md) | Julian Goldie SEO (@JulianGoldieSEO) | Sat 28 Nov 2026, 14:01 WET (UTC+0) | [source](https://x.com/JulianGoldieSEO/status/2126677878440169603) | `articles/juliangoldie--how-i-rank-in-ai-everywhere/article.md` |

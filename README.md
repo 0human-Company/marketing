@@ -28,12 +28,13 @@ Each item has the date it was shared, Vijay's note, the full post text verbatim,
 
 ## Counts
 
-- Items: **88** across 10 category folders
+- Items: **88** across 10 category folders, plus **1** standalone X Article in [`articles/`](articles/)
 - Linked repos: **118**, with **432** full `SKILL.md` files and **513** other skill-folder files
 - Media: images with a recorded original URL link to it; images and videos without one are marked `[image: … — not included in this export]` / `[video: …]` and listed in [`data/missing-assets.json`](data/missing-assets.json) (161 entries)
 
 ## Start here
 
+- [How I Rank in AI Everywhere (432,000 AI Mentions) — Julian Goldie SEO](articles/juliangoldie--how-i-rank-in-ai-everywhere/article.md) (standalone article, added 29 Nov 2026)
 - [#24. X Article: "10/10 AI Visibility Growth with Fable 5.2": 232 SEO/AI-visibility tactics behind 170,000 AI mentions, ranked (also re-shared on 22 Nov)](items/02-seo-aeo-ai-visibility/024-x-article-10-10-ai-visibility-growth-with-fable-5-2-232-seo.md)
 - [#131. X Article: "SEO Engineering: One Bot, Five Departments, an Entire Agency" (note: include with the "SEO swarm")](items/02-seo-aeo-ai-visibility/131-x-article-seo-engineering-one-bot-five-departments-an.md)
 - [#58. X Article: "Breakdown Of Ramp's $60B Outbound GTM Strategy"](items/03-sales-gtm-outbound/058-x-article-breakdown-of-ramp-s-60b-outbound-gtm-strategy.md)
